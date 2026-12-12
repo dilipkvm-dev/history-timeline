@@ -43,6 +43,15 @@ Standing rules for working on History Timeline. See README.md for what the proje
 - **Never push to `main`.**
 - Work on a branch named after the ticket (e.g. `t1-structure`).
 - Open a pull request against `main` for a person to review. Don't merge it yourself.
+- **One ticket per pull request.** Keep pull requests small and focused; don't mix in
+  unrelated changes.
+- Use **Conventional Commit** messages: start with `feat:`, `fix:`, `docs:`, `test:` or
+  `chore:` (e.g. `docs: add data import guide`).
+
+## Dependencies
+
+- **Ask before adding any new package or dependency** (frontend or backend), and explain
+  why it's needed and what it does. Don't install it until the user agrees.
 
 ## Secrets
 
