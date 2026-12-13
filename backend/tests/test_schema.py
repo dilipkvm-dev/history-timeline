@@ -27,6 +27,16 @@ SOURCED = {"source": "test fixture", "licence": "CC0-1.0"}
 # A small square around Rome, as a one-part MultiPolygon (longitude latitude).
 ROME_SQUARE_WKT = "MULTIPOLYGON(((12 41,13 41,13 42,12 42,12 41)))"
 
+# Our tables live in the "public" schema. Look only there: the postgis/postgis
+# image also installs add-ons (e.g. the Tiger geocoder) with tables of their
+# own, one of which is also called "place".
+SCHEMA = "public"
+
+
+def public_tables(engine) -> set[str]:
+    return set(inspect(engine).get_table_names(schema=SCHEMA))
+
+
 EXPECTED_TABLES = {
     "polity",
     "border_snapshot",
@@ -43,14 +53,14 @@ EXPECTED_TABLES = {
 
 
 def test_migrations_create_every_table(migrated_engine):
-    tables = set(inspect(migrated_engine).get_table_names())
+    tables = public_tables(migrated_engine)
     assert EXPECTED_TABLES <= tables
 
 
 def test_every_table_has_source_and_licence(migrated_engine):
     inspector = inspect(migrated_engine)
     for table in EXPECTED_TABLES:
-        columns = {c["name"]: c for c in inspector.get_columns(table)}
+        columns = {c["name"]: c for c in inspector.get_columns(table, schema=SCHEMA)}
         for name in ("source", "licence"):
             assert name in columns, f"{table} has no {name} column"
             assert columns[name]["nullable"] is False, f"{table}.{name} is optional"
@@ -250,6 +260,6 @@ def test_unknown_saved_item_type_is_refused(session):
 
 def test_migrations_can_be_undone_and_redone(alembic_config, migrated_engine):
     command.downgrade(alembic_config, "base")
-    assert not EXPECTED_TABLES & set(inspect(migrated_engine).get_table_names())
+    assert not EXPECTED_TABLES & public_tables(migrated_engine)
     command.upgrade(alembic_config, "head")
-    assert EXPECTED_TABLES <= set(inspect(migrated_engine).get_table_names())
+    assert EXPECTED_TABLES <= public_tables(migrated_engine)
