@@ -7,12 +7,26 @@ them to the browser (for example, "all events between 500 BCE and 100 CE in Euro
 - **Database:** PostgreSQL with the PostGIS extension for map/location data.
 - **Tests:** pytest. All new backend code needs tests.
 - **Configuration:** settings and secrets come from environment variables, never from code.
-- **Status:** one endpoint, `GET /health`, which returns `{"status": "ok"}`, plus the
-  database tables (see "Database" below).
+- **Status:** read-only endpoints (below), plus the database tables (see "Database").
+
+## Endpoints
+
+All years are signed integers: BCE is negative, and there is no year 0.
+Full details, with a "Try it out" button, are at <http://127.0.0.1:8000/docs> while the
+server runs.
+
+- `GET /health`: is the API running? Returns `{"status": "ok"}`. Needs no database.
+- `GET /borders`: every border snapshot as one GeoJSON FeatureCollection.
+- `GET /events?category=war,leader`: events, oldest first. `category` is optional.
+- `GET /polities/{id}`: one realm's summary, government, key figures, rulers and
+  snapshot years. Unknown id: 404.
+- `GET /rulers?year=-200`: who ruled each realm that existed in that year (or its
+  government, if no ruler matches). Year 0: 422.
 
 ## Layout
 
-- `app/main.py`: the FastAPI app and its endpoints.
+- `app/main.py`: the FastAPI app.
+- `app/api.py`: the read-only endpoints.
 - `app/models.py`: the database tables, described in Python (SQLAlchemy models).
 - `app/seed_sample.py`: loads the sample data file into the database.
 - `app/db.py`: reads the database address from the `DATABASE_URL` environment variable.

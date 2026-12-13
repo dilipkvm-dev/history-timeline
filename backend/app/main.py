@@ -2,7 +2,10 @@
 
 from fastapi import FastAPI
 
+from app.api import router
+
 app = FastAPI(title="History Timeline API")
+app.include_router(router)
 
 
 @app.get("/health")
