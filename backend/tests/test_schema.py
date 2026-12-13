@@ -47,6 +47,7 @@ HISTORICAL_TABLES = {
     "event_polity",
     "event_person",
     "rule",
+    "polity_key_figure",
 }
 # Tables holding users' own data: no source or licence.
 USER_TABLES = {"app_user", "saved_item", "note"}

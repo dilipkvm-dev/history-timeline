@@ -202,6 +202,19 @@ class EventPerson(SourcedMixin, Base):
     )
 
 
+class PolityKeyFigure(SourcedMixin, Base):
+    """Links a polity to a person who was one of its key figures (many-to-many)."""
+
+    __tablename__ = "polity_key_figure"
+
+    polity_id: Mapped[int] = mapped_column(
+        ForeignKey("polity.id", ondelete="CASCADE"), primary_key=True
+    )
+    person_id: Mapped[int] = mapped_column(
+        ForeignKey("person.id", ondelete="CASCADE"), primary_key=True, index=True
+    )
+
+
 class Rule(SourcedMixin, Base):
     """A person ruling a polity from one year to another."""
 

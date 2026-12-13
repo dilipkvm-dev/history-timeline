@@ -14,6 +14,7 @@ them to the browser (for example, "all events between 500 BCE and 100 CE in Euro
 
 - `app/main.py`: the FastAPI app and its endpoints.
 - `app/models.py`: the database tables, described in Python (SQLAlchemy models).
+- `app/seed_sample.py`: loads the sample data file into the database.
 - `app/db.py`: reads the database address from the `DATABASE_URL` environment variable.
 - `alembic.ini`, `migrations/`: Alembic migrations, the step-by-step scripts that create
   and change the database tables.
@@ -101,6 +102,18 @@ python -m alembic current           # show which version the database is at
 
 **Warning:** the tests wipe and rebuild the database in `DATABASE_URL`. Point it at a
 separate test database, never one with data you want to keep.
+
+### Loading the sample data
+
+`data/sample/prototype.json` holds hand-made sample data for testing (not for
+publication). To load it, run the migrations first, then:
+
+```bash
+python -m app.seed_sample ../data/sample/prototype.json
+```
+
+It prints how many of each thing were loaded. It is safe to run again: a second run updates
+the same rows instead of adding copies.
 
 ### Rules built into the tables
 
