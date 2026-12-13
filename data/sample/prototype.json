@@ -1,0 +1,5571 @@
+{
+ "about": "Sample data from the History Timeline prototype (Dec 2026). Hand-made for testing: borders are rough sketches, and events and rulers were written from general knowledge without checking against sources. Not for publication.",
+ "source": "History Timeline prototype (hand-made sample data)",
+ "licence": "sample data, not for publication",
+ "years": "Signed integers: BCE negative, no year 0.",
+ "categories": [
+  {
+   "key": "war",
+   "label": "Wars",
+   "colour": "#c0392b"
+  },
+  {
+   "key": "leader",
+   "label": "Leaders",
+   "colour": "#7b4fb0"
+  },
+  {
+   "key": "invent",
+   "label": "Inventions",
+   "colour": "#14866d"
+  },
+  {
+   "key": "arch",
+   "label": "Architecture",
+   "colour": "#b66d0d"
+  },
+  {
+   "key": "lit",
+   "label": "Literature",
+   "colour": "#2a74b8"
+  }
+ ],
+ "polities": [
+  {
+   "key": "rome",
+   "name": "Rome",
+   "start_year": -753,
+   "end_year": 476,
+   "end_note": null,
+   "colour": "#b3262e",
+   "summary": "Began as a small city-state on the Tiber and grew into an empire ringing the whole Mediterranean. Its western half collapsed in the 400s CE.",
+   "government": null,
+   "key_figures": [
+    {
+     "name": "Romulus",
+     "dates_note": "legendary founder"
+    },
+    {
+     "name": "Scipio Africanus",
+     "dates_note": "236–183 BCE"
+    },
+    {
+     "name": "Julius Caesar",
+     "dates_note": "100–44 BCE"
+    },
+    {
+     "name": "Augustus",
+     "dates_note": "63 BCE–14 CE"
+    },
+    {
+     "name": "Trajan",
+     "dates_note": "53–117 CE"
+    },
+    {
+     "name": "Constantine I",
+     "dates_note": "c. 272–337 CE"
+    }
+   ],
+   "snapshots": [
+    {
+     "year": -753,
+     "label": "Kingdom",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          12,
+          42.4
+         ],
+         [
+          13,
+          42.3
+         ],
+         [
+          13.3,
+          41.3
+         ],
+         [
+          12.2,
+          41.5
+         ],
+         [
+          12,
+          42.4
+         ]
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "year": -509,
+     "label": "Republic",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          11.7,
+          42.6
+         ],
+         [
+          13.2,
+          42.4
+         ],
+         [
+          13.6,
+          41.2
+         ],
+         [
+          12.2,
+          41.4
+         ],
+         [
+          11.7,
+          42.6
+         ]
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "year": -264,
+     "label": "Republic",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          9.8,
+          44.2
+         ],
+         [
+          13.8,
+          43.6
+         ],
+         [
+          19,
+          40.2
+         ],
+         [
+          16.8,
+          38.3
+         ],
+         [
+          15.6,
+          38.3
+         ],
+         [
+          11,
+          41.3
+         ],
+         [
+          9.8,
+          44.2
+         ]
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "year": -146,
+     "label": "Republic",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          7,
+          46
+         ],
+         [
+          14,
+          46
+         ],
+         [
+          14,
+          43.5
+         ],
+         [
+          19,
+          40.2
+         ],
+         [
+          16.5,
+          37.5
+         ],
+         [
+          12,
+          36.3
+         ],
+         [
+          8,
+          38.8
+         ],
+         [
+          7.5,
+          43.5
+         ],
+         [
+          7,
+          46
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          -6.5,
+          35.9
+         ],
+         [
+          -6.5,
+          38.8
+         ],
+         [
+          -3,
+          40.2
+         ],
+         [
+          0.5,
+          42.6
+         ],
+         [
+          3.5,
+          42.5
+         ],
+         [
+          0.8,
+          39
+         ],
+         [
+          -1.5,
+          36.5
+         ],
+         [
+          -6.5,
+          35.9
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          8.3,
+          37.5
+         ],
+         [
+          11.5,
+          37.5
+         ],
+         [
+          11.5,
+          34.8
+         ],
+         [
+          8.3,
+          35
+         ],
+         [
+          8.3,
+          37.5
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          19,
+          42
+         ],
+         [
+          23.8,
+          41.8
+         ],
+         [
+          24.5,
+          40.6
+         ],
+         [
+          24.5,
+          36
+         ],
+         [
+          21,
+          36
+         ],
+         [
+          19,
+          40
+         ],
+         [
+          19,
+          42
+         ]
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "year": -44,
+     "label": "Republic",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          -10,
+          35.9
+         ],
+         [
+          -10,
+          44
+         ],
+         [
+          3.4,
+          44
+         ],
+         [
+          3.5,
+          42.3
+         ],
+         [
+          0.5,
+          39
+         ],
+         [
+          -1.5,
+          36.3
+         ],
+         [
+          -10,
+          35.9
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          -2,
+          51
+         ],
+         [
+          8,
+          51
+         ],
+         [
+          8,
+          43.5
+         ],
+         [
+          3,
+          42.3
+         ],
+         [
+          -2,
+          43.5
+         ],
+         [
+          -2,
+          51
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          7,
+          46.5
+         ],
+         [
+          14,
+          46.5
+         ],
+         [
+          14,
+          43.5
+         ],
+         [
+          19,
+          40.2
+         ],
+         [
+          16.5,
+          36.3
+         ],
+         [
+          12,
+          36.3
+         ],
+         [
+          8,
+          38.6
+         ],
+         [
+          7.5,
+          43.5
+         ],
+         [
+          7,
+          46.5
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          14,
+          46.5
+         ],
+         [
+          22,
+          44
+         ],
+         [
+          26.5,
+          42.3
+         ],
+         [
+          26.5,
+          40.5
+         ],
+         [
+          26.5,
+          34.8
+         ],
+         [
+          21,
+          35
+         ],
+         [
+          18,
+          40
+         ],
+         [
+          14,
+          43.5
+         ],
+         [
+          14,
+          46.5
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          26,
+          41
+         ],
+         [
+          30,
+          41.3
+         ],
+         [
+          33.5,
+          40
+         ],
+         [
+          33.5,
+          35.8
+         ],
+         [
+          26,
+          35.8
+         ],
+         [
+          26,
+          41
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          35.4,
+          36.6
+         ],
+         [
+          38,
+          36.6
+         ],
+         [
+          38,
+          32.5
+         ],
+         [
+          34.7,
+          32.5
+         ],
+         [
+          35.4,
+          36.6
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          32,
+          35.9
+         ],
+         [
+          35,
+          35.9
+         ],
+         [
+          35,
+          34.4
+         ],
+         [
+          32,
+          34.4
+         ],
+         [
+          32,
+          35.9
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          -1,
+          37.5
+         ],
+         [
+          11.5,
+          37.5
+         ],
+         [
+          11.5,
+          33
+         ],
+         [
+          -1,
+          34
+         ],
+         [
+          -1,
+          37.5
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          19.5,
+          33.2
+         ],
+         [
+          25.2,
+          33.2
+         ],
+         [
+          25.2,
+          30
+         ],
+         [
+          19.5,
+          30
+         ],
+         [
+          19.5,
+          33.2
+         ]
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "year": -27,
+     "label": "Empire",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          -10,
+          33
+         ],
+         [
+          -10,
+          44
+         ],
+         [
+          -4,
+          48.5
+         ],
+         [
+          -1,
+          51
+         ],
+         [
+          8,
+          51
+         ],
+         [
+          8,
+          48
+         ],
+         [
+          14,
+          47.5
+         ],
+         [
+          20,
+          45.5
+         ],
+         [
+          26,
+          44
+         ],
+         [
+          28.8,
+          41.3
+         ],
+         [
+          32,
+          41.6
+         ],
+         [
+          33.5,
+          40
+         ],
+         [
+          36.5,
+          38
+         ],
+         [
+          38,
+          36.6
+         ],
+         [
+          38.5,
+          32
+         ],
+         [
+          35,
+          28
+         ],
+         [
+          30,
+          28
+         ],
+         [
+          25,
+          30.5
+         ],
+         [
+          20,
+          30
+         ],
+         [
+          15,
+          31.5
+         ],
+         [
+          10,
+          32.5
+         ],
+         [
+          5,
+          33.8
+         ],
+         [
+          -2,
+          34.2
+         ],
+         [
+          -6,
+          33.5
+         ],
+         [
+          -10,
+          33
+         ]
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "year": 117,
+     "label": "Empire at its height",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          -10,
+          33
+         ],
+         [
+          -10,
+          44
+         ],
+         [
+          -4,
+          48.5
+         ],
+         [
+          -5.5,
+          50
+         ],
+         [
+          -3,
+          56
+         ],
+         [
+          2,
+          52
+         ],
+         [
+          8,
+          51
+         ],
+         [
+          8,
+          48
+         ],
+         [
+          14,
+          47.5
+         ],
+         [
+          20,
+          45.5
+         ],
+         [
+          25,
+          47.8
+         ],
+         [
+          29.5,
+          45.5
+         ],
+         [
+          29,
+          43
+         ],
+         [
+          28.8,
+          41.3
+         ],
+         [
+          32,
+          41.6
+         ],
+         [
+          35,
+          42.3
+         ],
+         [
+          41.5,
+          41.5
+         ],
+         [
+          44,
+          37
+         ],
+         [
+          48,
+          30
+         ],
+         [
+          38,
+          32
+         ],
+         [
+          35,
+          28
+         ],
+         [
+          30,
+          28
+         ],
+         [
+          25,
+          30.5
+         ],
+         [
+          20,
+          30
+         ],
+         [
+          15,
+          31.5
+         ],
+         [
+          10,
+          32.5
+         ],
+         [
+          5,
+          33.8
+         ],
+         [
+          -2,
+          34.2
+         ],
+         [
+          -6,
+          33.5
+         ],
+         [
+          -10,
+          33
+         ]
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "year": 275,
+     "label": "Empire",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          -10,
+          33
+         ],
+         [
+          -10,
+          44
+         ],
+         [
+          -4,
+          48.5
+         ],
+         [
+          -5.5,
+          50
+         ],
+         [
+          -3,
+          56
+         ],
+         [
+          2,
+          52
+         ],
+         [
+          8,
+          51
+         ],
+         [
+          8,
+          48
+         ],
+         [
+          14,
+          47.5
+         ],
+         [
+          20,
+          45.5
+         ],
+         [
+          29.5,
+          44.5
+         ],
+         [
+          28.8,
+          41.3
+         ],
+         [
+          32,
+          41.6
+         ],
+         [
+          35,
+          42.3
+         ],
+         [
+          41.5,
+          41.5
+         ],
+         [
+          40,
+          36
+         ],
+         [
+          38,
+          32
+         ],
+         [
+          35,
+          28
+         ],
+         [
+          30,
+          28
+         ],
+         [
+          25,
+          30.5
+         ],
+         [
+          20,
+          30
+         ],
+         [
+          15,
+          31.5
+         ],
+         [
+          10,
+          32.5
+         ],
+         [
+          5,
+          33.8
+         ],
+         [
+          -2,
+          34.2
+         ],
+         [
+          -6,
+          33.5
+         ],
+         [
+          -10,
+          33
+         ]
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "year": 395,
+     "label": "Western Empire",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          -10,
+          33
+         ],
+         [
+          -10,
+          44
+         ],
+         [
+          -4,
+          48.5
+         ],
+         [
+          -5.5,
+          50
+         ],
+         [
+          -3,
+          56
+         ],
+         [
+          2,
+          52
+         ],
+         [
+          8,
+          51
+         ],
+         [
+          8,
+          48
+         ],
+         [
+          14,
+          47.5
+         ],
+         [
+          20,
+          45.5
+         ],
+         [
+          19,
+          42
+         ],
+         [
+          19.8,
+          39.5
+         ],
+         [
+          20.5,
+          36
+         ],
+         [
+          23,
+          33
+         ],
+         [
+          20,
+          30
+         ],
+         [
+          15,
+          31.5
+         ],
+         [
+          10,
+          32.5
+         ],
+         [
+          5,
+          33.8
+         ],
+         [
+          -2,
+          34.2
+         ],
+         [
+          -6,
+          33.5
+         ],
+         [
+          -10,
+          33
+         ]
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "year": 418,
+     "label": "Western Empire",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          -10,
+          33
+         ],
+         [
+          -10,
+          43.3
+         ],
+         [
+          -1.5,
+          43.3
+         ],
+         [
+          -1.5,
+          51
+         ],
+         [
+          8,
+          51
+         ],
+         [
+          8,
+          48
+         ],
+         [
+          14,
+          47.5
+         ],
+         [
+          20,
+          45.5
+         ],
+         [
+          19,
+          42
+         ],
+         [
+          19.8,
+          39.5
+         ],
+         [
+          20.5,
+          36
+         ],
+         [
+          23,
+          33
+         ],
+         [
+          20,
+          30
+         ],
+         [
+          15,
+          31.5
+         ],
+         [
+          10,
+          32.5
+         ],
+         [
+          5,
+          33.8
+         ],
+         [
+          -2,
+          34.2
+         ],
+         [
+          -6,
+          33.5
+         ],
+         [
+          -10,
+          33
+         ]
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "year": 439,
+     "label": "Western Empire",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          3,
+          42.4
+         ],
+         [
+          3,
+          49
+         ],
+         [
+          8,
+          49
+         ],
+         [
+          14,
+          47.5
+         ],
+         [
+          20,
+          45.5
+         ],
+         [
+          19,
+          42
+         ],
+         [
+          19.8,
+          39.5
+         ],
+         [
+          20.5,
+          36
+         ],
+         [
+          14,
+          36
+         ],
+         [
+          11.3,
+          38.5
+         ],
+         [
+          9,
+          38.6
+         ],
+         [
+          7.5,
+          42
+         ],
+         [
+          3,
+          42.4
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          23,
+          33
+         ],
+         [
+          20,
+          30
+         ],
+         [
+          15,
+          31.5
+         ],
+         [
+          11.5,
+          32.5
+         ],
+         [
+          11.5,
+          34
+         ],
+         [
+          20,
+          33.5
+         ],
+         [
+          23,
+          33
+         ]
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "year": 455,
+     "label": "Western Empire",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          5.5,
+          44
+         ],
+         [
+          5,
+          48
+         ],
+         [
+          8,
+          48
+         ],
+         [
+          14,
+          47.5
+         ],
+         [
+          20,
+          45.5
+         ],
+         [
+          19,
+          42
+         ],
+         [
+          19.8,
+          39.5
+         ],
+         [
+          20.5,
+          36
+         ],
+         [
+          14,
+          36
+         ],
+         [
+          11.3,
+          38.5
+         ],
+         [
+          10,
+          43.4
+         ],
+         [
+          7.5,
+          44
+         ],
+         [
+          5.5,
+          44
+         ]
+        ]
+       ]
+      ]
+     }
+    }
+   ],
+   "rulers": [
+    {
+     "name": "Romulus",
+     "title": "king",
+     "from_year": -753,
+     "to_year": -716,
+     "note": "legendary"
+    },
+    {
+     "name": "Numa Pompilius",
+     "title": "king",
+     "from_year": -715,
+     "to_year": -673,
+     "note": "legendary"
+    },
+    {
+     "name": "Tullus Hostilius",
+     "title": "king",
+     "from_year": -673,
+     "to_year": -642,
+     "note": "legendary"
+    },
+    {
+     "name": "Ancus Marcius",
+     "title": "king",
+     "from_year": -642,
+     "to_year": -617
+    },
+    {
+     "name": "Tarquinius Priscus",
+     "title": "king",
+     "from_year": -616,
+     "to_year": -579
+    },
+    {
+     "name": "Servius Tullius",
+     "title": "king",
+     "from_year": -578,
+     "to_year": -535
+    },
+    {
+     "name": "Tarquinius Superbus",
+     "title": "king",
+     "from_year": -535,
+     "to_year": -509
+    },
+    {
+     "description": "Republic: two consuls elected each year",
+     "from_year": -509,
+     "to_year": -82,
+     "kind": "institution"
+    },
+    {
+     "name": "Sulla",
+     "title": "dictator",
+     "from_year": -82,
+     "to_year": -79
+    },
+    {
+     "description": "Republic: two consuls elected each year",
+     "from_year": -79,
+     "to_year": -49,
+     "kind": "institution"
+    },
+    {
+     "name": "Julius Caesar",
+     "title": "dictator",
+     "from_year": -49,
+     "to_year": -44
+    },
+    {
+     "description": "Second Triumvirate: Octavian, Mark Antony and Lepidus",
+     "from_year": -43,
+     "to_year": -31,
+     "kind": "group or unclear"
+    },
+    {
+     "name": "Octavian",
+     "title": null,
+     "from_year": -31,
+     "to_year": -27,
+     "note": "sole ruler before taking the title Augustus"
+    },
+    {
+     "name": "Augustus",
+     "title": "emperor",
+     "from_year": -27,
+     "to_year": 14
+    },
+    {
+     "name": "Tiberius",
+     "title": "emperor",
+     "from_year": 14,
+     "to_year": 37
+    },
+    {
+     "name": "Caligula",
+     "title": "emperor",
+     "from_year": 37,
+     "to_year": 41
+    },
+    {
+     "name": "Claudius",
+     "title": "emperor",
+     "from_year": 41,
+     "to_year": 54
+    },
+    {
+     "name": "Nero",
+     "title": "emperor",
+     "from_year": 54,
+     "to_year": 68
+    },
+    {
+     "description": "Galba, Otho and Vitellius",
+     "from_year": 68,
+     "to_year": 69,
+     "kind": "group or unclear"
+    },
+    {
+     "name": "Vespasian",
+     "title": "emperor",
+     "from_year": 69,
+     "to_year": 79
+    },
+    {
+     "name": "Titus",
+     "title": "emperor",
+     "from_year": 79,
+     "to_year": 81
+    },
+    {
+     "name": "Domitian",
+     "title": "emperor",
+     "from_year": 81,
+     "to_year": 96
+    },
+    {
+     "name": "Nerva",
+     "title": "emperor",
+     "from_year": 96,
+     "to_year": 98
+    },
+    {
+     "name": "Trajan",
+     "title": "emperor",
+     "from_year": 98,
+     "to_year": 117
+    },
+    {
+     "name": "Hadrian",
+     "title": "emperor",
+     "from_year": 117,
+     "to_year": 138
+    },
+    {
+     "name": "Antoninus Pius",
+     "title": "emperor",
+     "from_year": 138,
+     "to_year": 161
+    },
+    {
+     "name": "Marcus Aurelius",
+     "title": "emperor",
+     "from_year": 161,
+     "to_year": 180
+    },
+    {
+     "name": "Commodus",
+     "title": "emperor",
+     "from_year": 180,
+     "to_year": 192
+    },
+    {
+     "name": "Septimius Severus",
+     "title": "emperor",
+     "from_year": 193,
+     "to_year": 211
+    },
+    {
+     "name": "Caracalla",
+     "title": "emperor",
+     "from_year": 211,
+     "to_year": 217
+    },
+    {
+     "description": "Macrinus, then Elagabalus",
+     "from_year": 217,
+     "to_year": 222,
+     "kind": "group or unclear"
+    },
+    {
+     "name": "Severus Alexander",
+     "title": "emperor",
+     "from_year": 222,
+     "to_year": 235
+    },
+    {
+     "description": "Many short-lived emperors (crisis of the third century)",
+     "from_year": 235,
+     "to_year": 270,
+     "kind": "institution"
+    },
+    {
+     "name": "Aurelian",
+     "title": "emperor",
+     "from_year": 270,
+     "to_year": 275
+    },
+    {
+     "name": "Probus",
+     "title": "emperor",
+     "from_year": 276,
+     "to_year": 282
+    },
+    {
+     "description": "Carus and his sons",
+     "from_year": 282,
+     "to_year": 284,
+     "kind": "group or unclear"
+    },
+    {
+     "name": "Diocletian",
+     "title": "emperor",
+     "from_year": 284,
+     "to_year": 305,
+     "note": "sharing power in a tetrarchy"
+    },
+    {
+     "name": "Constantine I",
+     "title": "emperor",
+     "from_year": 306,
+     "to_year": 337
+    },
+    {
+     "name": "Constantius II",
+     "title": "emperor",
+     "from_year": 337,
+     "to_year": 361
+    },
+    {
+     "name": "Julian",
+     "title": "emperor",
+     "from_year": 361,
+     "to_year": 363
+    },
+    {
+     "name": "Jovian",
+     "title": "emperor",
+     "from_year": 363,
+     "to_year": 364
+    },
+    {
+     "name": "Valentinian I",
+     "title": "emperor",
+     "from_year": 364,
+     "to_year": 375,
+     "note": "Western emperor"
+    },
+    {
+     "name": "Gratian",
+     "title": "emperor",
+     "from_year": 375,
+     "to_year": 383,
+     "note": "Western emperor"
+    },
+    {
+     "name": "Valentinian II",
+     "title": "emperor",
+     "from_year": 383,
+     "to_year": 392,
+     "note": "Western emperor"
+    },
+    {
+     "name": "Eugenius",
+     "title": "usurper",
+     "from_year": 392,
+     "to_year": 394
+    },
+    {
+     "name": "Theodosius I",
+     "title": "emperor",
+     "from_year": 394,
+     "to_year": 395
+    },
+    {
+     "name": "Honorius",
+     "title": "emperor",
+     "from_year": 395,
+     "to_year": 423
+    },
+    {
+     "name": "Joannes",
+     "title": "usurper",
+     "from_year": 423,
+     "to_year": 425
+    },
+    {
+     "name": "Valentinian III",
+     "title": "emperor",
+     "from_year": 425,
+     "to_year": 455
+    },
+    {
+     "description": "Several short-lived emperors",
+     "from_year": 455,
+     "to_year": 475,
+     "kind": "institution"
+    },
+    {
+     "name": "Romulus Augustulus",
+     "title": "emperor",
+     "from_year": 475,
+     "to_year": 476
+    }
+   ]
+  },
+  {
+   "key": "carthage",
+   "name": "Carthage",
+   "start_year": -800,
+   "end_year": -146,
+   "end_note": null,
+   "colour": "#6b3fa0",
+   "summary": "A Phoenician colony in modern Tunisia that built a sea-trading empire across the western Mediterranean. Rome destroyed it in 146 BCE.",
+   "government": "elected magistrates (suffetes) and a council of elders",
+   "key_figures": [
+    {
+     "name": "Dido",
+     "dates_note": "legendary founder"
+    },
+    {
+     "name": "Hamilcar Barca",
+     "dates_note": "c. 275–228 BCE"
+    },
+    {
+     "name": "Hannibal",
+     "dates_note": "247–c. 183 BCE"
+    }
+   ],
+   "snapshots": [
+    {
+     "year": -800,
+     "label": "Colony",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          9.6,
+          37.4
+         ],
+         [
+          11,
+          37.4
+         ],
+         [
+          11,
+          36.2
+         ],
+         [
+          9.6,
+          36.2
+         ],
+         [
+          9.6,
+          37.4
+         ]
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "year": -550,
+     "label": "Sea empire",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          -2,
+          36.2
+         ],
+         [
+          11.5,
+          37.6
+         ],
+         [
+          15.5,
+          32.6
+         ],
+         [
+          15.5,
+          31.5
+         ],
+         [
+          11,
+          32.5
+         ],
+         [
+          -2,
+          34.8
+         ],
+         [
+          -2,
+          36.2
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          12,
+          38.4
+         ],
+         [
+          13.4,
+          38.4
+         ],
+         [
+          13.4,
+          37.2
+         ],
+         [
+          12,
+          37.4
+         ],
+         [
+          12,
+          38.4
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          8,
+          41.4
+         ],
+         [
+          10,
+          41.4
+         ],
+         [
+          10,
+          38.6
+         ],
+         [
+          8,
+          38.6
+         ],
+         [
+          8,
+          41.4
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          -6,
+          37.3
+         ],
+         [
+          -2,
+          37.3
+         ],
+         [
+          -1.5,
+          36.4
+         ],
+         [
+          -6,
+          35.9
+         ],
+         [
+          -6,
+          37.3
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          1,
+          40.2
+         ],
+         [
+          3.6,
+          40.2
+         ],
+         [
+          3.6,
+          38.6
+         ],
+         [
+          1,
+          38.6
+         ],
+         [
+          1,
+          40.2
+         ]
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "year": -241,
+     "label": "After the First Punic War",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          -2,
+          36.2
+         ],
+         [
+          11.5,
+          37.6
+         ],
+         [
+          15.5,
+          32.6
+         ],
+         [
+          15.5,
+          31.5
+         ],
+         [
+          11,
+          32.5
+         ],
+         [
+          -2,
+          34.8
+         ],
+         [
+          -2,
+          36.2
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          -6,
+          37.3
+         ],
+         [
+          -2,
+          37.3
+         ],
+         [
+          -1.5,
+          36.4
+         ],
+         [
+          -6,
+          35.9
+         ],
+         [
+          -6,
+          37.3
+         ]
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "year": -228,
+     "label": "Barcid Spain",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          -2,
+          36.2
+         ],
+         [
+          11.5,
+          37.6
+         ],
+         [
+          15.5,
+          32.6
+         ],
+         [
+          15.5,
+          31.5
+         ],
+         [
+          11,
+          32.5
+         ],
+         [
+          -2,
+          34.8
+         ],
+         [
+          -2,
+          36.2
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          -7,
+          36
+         ],
+         [
+          -7,
+          39.5
+         ],
+         [
+          -1,
+          41.5
+         ],
+         [
+          0.9,
+          40.8
+         ],
+         [
+          0.2,
+          38.8
+         ],
+         [
+          -2,
+          36.5
+         ],
+         [
+          -7,
+          36
+         ]
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "year": -201,
+     "label": "After Zama",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          8.3,
+          37.6
+         ],
+         [
+          11.5,
+          37.6
+         ],
+         [
+          11.5,
+          34.5
+         ],
+         [
+          8.3,
+          35
+         ],
+         [
+          8.3,
+          37.6
+         ]
+        ]
+       ]
+      ]
+     }
+    }
+   ],
+   "rulers": []
+  },
+  {
+   "key": "greeks",
+   "name": "Greek city-states",
+   "start_year": -800,
+   "end_year": -338,
+   "end_note": null,
+   "colour": "#2a7f9e",
+   "summary": "Independent cities such as Athens, Sparta and Corinth, linked by language and religion, which founded colonies across the sea.",
+   "government": "no single ruler; independent cities such as Athens and Sparta",
+   "key_figures": [
+    {
+     "name": "Homer",
+     "dates_note": "8th century BCE"
+    },
+    {
+     "name": "Solon",
+     "dates_note": "c. 630–560 BCE"
+    },
+    {
+     "name": "Leonidas",
+     "dates_note": "died 480 BCE"
+    },
+    {
+     "name": "Pericles",
+     "dates_note": "c. 495–429 BCE"
+    },
+    {
+     "name": "Socrates",
+     "dates_note": "c. 470–399 BCE"
+    }
+   ],
+   "snapshots": [
+    {
+     "year": -800,
+     "label": "Archaic Greece",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          19.5,
+          40.3
+         ],
+         [
+          23,
+          40.6
+         ],
+         [
+          23.5,
+          39
+         ],
+         [
+          24.5,
+          36
+         ],
+         [
+          21,
+          36
+         ],
+         [
+          19.8,
+          38
+         ],
+         [
+          19.5,
+          40.3
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          26,
+          40
+         ],
+         [
+          27.6,
+          40
+         ],
+         [
+          27.6,
+          36.8
+         ],
+         [
+          26,
+          36.8
+         ],
+         [
+          26,
+          40
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          23,
+          35.8
+         ],
+         [
+          26.6,
+          35.8
+         ],
+         [
+          26.6,
+          34.8
+         ],
+         [
+          23,
+          34.8
+         ],
+         [
+          23,
+          35.8
+         ]
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "year": -650,
+     "label": "Colonies spread",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          19.5,
+          40.3
+         ],
+         [
+          23,
+          40.6
+         ],
+         [
+          23.5,
+          39
+         ],
+         [
+          24.5,
+          36
+         ],
+         [
+          21,
+          36
+         ],
+         [
+          19.8,
+          38
+         ],
+         [
+          19.5,
+          40.3
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          26,
+          40
+         ],
+         [
+          27.6,
+          40
+         ],
+         [
+          27.6,
+          36.8
+         ],
+         [
+          26,
+          36.8
+         ],
+         [
+          26,
+          40
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          23,
+          35.8
+         ],
+         [
+          26.6,
+          35.8
+         ],
+         [
+          26.6,
+          34.8
+         ],
+         [
+          23,
+          34.8
+         ],
+         [
+          23,
+          35.8
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          15.6,
+          40.6
+         ],
+         [
+          17.5,
+          40.6
+         ],
+         [
+          17.3,
+          39
+         ],
+         [
+          16.2,
+          38
+         ],
+         [
+          15.6,
+          38
+         ],
+         [
+          15.6,
+          40.6
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          14.5,
+          38.3
+         ],
+         [
+          15.7,
+          38.3
+         ],
+         [
+          15.3,
+          36.6
+         ],
+         [
+          14.4,
+          36.8
+         ],
+         [
+          14.5,
+          38.3
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          4.8,
+          43.6
+         ],
+         [
+          6,
+          43.6
+         ],
+         [
+          6,
+          43.1
+         ],
+         [
+          4.8,
+          43.1
+         ],
+         [
+          4.8,
+          43.6
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          20.8,
+          33
+         ],
+         [
+          22.8,
+          33
+         ],
+         [
+          22.8,
+          32.2
+         ],
+         [
+          20.8,
+          32.2
+         ],
+         [
+          20.8,
+          33
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          22.8,
+          40.8
+         ],
+         [
+          24.5,
+          40.8
+         ],
+         [
+          24.5,
+          39.8
+         ],
+         [
+          22.8,
+          39.8
+         ],
+         [
+          22.8,
+          40.8
+         ]
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "year": -546,
+     "label": "Ionia lost to Persia",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          19.5,
+          40.3
+         ],
+         [
+          23,
+          40.6
+         ],
+         [
+          23.5,
+          39
+         ],
+         [
+          24.5,
+          36
+         ],
+         [
+          21,
+          36
+         ],
+         [
+          19.8,
+          38
+         ],
+         [
+          19.5,
+          40.3
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          23,
+          35.8
+         ],
+         [
+          26.6,
+          35.8
+         ],
+         [
+          26.6,
+          34.8
+         ],
+         [
+          23,
+          34.8
+         ],
+         [
+          23,
+          35.8
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          15.6,
+          40.6
+         ],
+         [
+          17.5,
+          40.6
+         ],
+         [
+          17.3,
+          39
+         ],
+         [
+          16.2,
+          38
+         ],
+         [
+          15.6,
+          38
+         ],
+         [
+          15.6,
+          40.6
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          14.5,
+          38.3
+         ],
+         [
+          15.7,
+          38.3
+         ],
+         [
+          15.3,
+          36.6
+         ],
+         [
+          14.4,
+          36.8
+         ],
+         [
+          14.5,
+          38.3
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          4.8,
+          43.6
+         ],
+         [
+          6,
+          43.6
+         ],
+         [
+          6,
+          43.1
+         ],
+         [
+          4.8,
+          43.1
+         ],
+         [
+          4.8,
+          43.6
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          20.8,
+          33
+         ],
+         [
+          22.8,
+          33
+         ],
+         [
+          22.8,
+          32.2
+         ],
+         [
+          20.8,
+          32.2
+         ],
+         [
+          20.8,
+          33
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          22.8,
+          40.8
+         ],
+         [
+          24.5,
+          40.8
+         ],
+         [
+          24.5,
+          39.8
+         ],
+         [
+          22.8,
+          39.8
+         ],
+         [
+          22.8,
+          40.8
+         ]
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "year": -479,
+     "label": "Classical Greece",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          19.5,
+          40.3
+         ],
+         [
+          23,
+          40.6
+         ],
+         [
+          23.5,
+          39
+         ],
+         [
+          24.5,
+          36
+         ],
+         [
+          21,
+          36
+         ],
+         [
+          19.8,
+          38
+         ],
+         [
+          19.5,
+          40.3
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          26,
+          40
+         ],
+         [
+          27.6,
+          40
+         ],
+         [
+          27.6,
+          36.8
+         ],
+         [
+          26,
+          36.8
+         ],
+         [
+          26,
+          40
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          23,
+          35.8
+         ],
+         [
+          26.6,
+          35.8
+         ],
+         [
+          26.6,
+          34.8
+         ],
+         [
+          23,
+          34.8
+         ],
+         [
+          23,
+          35.8
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          15.6,
+          40.6
+         ],
+         [
+          17.5,
+          40.6
+         ],
+         [
+          17.3,
+          39
+         ],
+         [
+          16.2,
+          38
+         ],
+         [
+          15.6,
+          38
+         ],
+         [
+          15.6,
+          40.6
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          14.5,
+          38.3
+         ],
+         [
+          15.7,
+          38.3
+         ],
+         [
+          15.3,
+          36.6
+         ],
+         [
+          14.4,
+          36.8
+         ],
+         [
+          14.5,
+          38.3
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          4.8,
+          43.6
+         ],
+         [
+          6,
+          43.6
+         ],
+         [
+          6,
+          43.1
+         ],
+         [
+          4.8,
+          43.1
+         ],
+         [
+          4.8,
+          43.6
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          20.8,
+          33
+         ],
+         [
+          22.8,
+          33
+         ],
+         [
+          22.8,
+          32.2
+         ],
+         [
+          20.8,
+          32.2
+         ],
+         [
+          20.8,
+          33
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          22.8,
+          40.8
+         ],
+         [
+          24.5,
+          40.8
+         ],
+         [
+          24.5,
+          39.8
+         ],
+         [
+          22.8,
+          39.8
+         ],
+         [
+          22.8,
+          40.8
+         ]
+        ]
+       ]
+      ]
+     }
+    }
+   ],
+   "rulers": []
+  },
+  {
+   "key": "macedon",
+   "name": "Macedon",
+   "start_year": -450,
+   "end_year": -168,
+   "end_note": null,
+   "colour": "#2e6b3a",
+   "summary": "A northern Greek kingdom. Under Alexander it conquered the Persian Empire in about a decade, then split among his generals.",
+   "government": null,
+   "key_figures": [
+    {
+     "name": "Philip II",
+     "dates_note": "382–336 BCE"
+    },
+    {
+     "name": "Alexander the Great",
+     "dates_note": "356–323 BCE"
+    },
+    {
+     "name": "Aristotle",
+     "dates_note": "384–322 BCE"
+    },
+    {
+     "name": "Antigonus Gonatas",
+     "dates_note": "c. 320–239 BCE"
+    }
+   ],
+   "snapshots": [
+    {
+     "year": -450,
+     "label": "Kingdom",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          20.5,
+          42
+         ],
+         [
+          24.5,
+          42
+         ],
+         [
+          24.5,
+          39.8
+         ],
+         [
+          21,
+          39.8
+         ],
+         [
+          20.5,
+          42
+         ]
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "year": -338,
+     "label": "Leader of Greece",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          19.3,
+          42
+         ],
+         [
+          26,
+          42
+         ],
+         [
+          26,
+          40.5
+         ],
+         [
+          24.5,
+          36
+         ],
+         [
+          21,
+          36
+         ],
+         [
+          19.5,
+          39
+         ],
+         [
+          19.3,
+          42
+         ]
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "year": -330,
+     "label": "Alexander's empire",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          19.3,
+          42
+         ],
+         [
+          26,
+          42
+         ],
+         [
+          28.9,
+          41.2
+         ],
+         [
+          35,
+          42.3
+         ],
+         [
+          41.5,
+          41.5
+         ],
+         [
+          50,
+          42
+         ],
+         [
+          60,
+          44
+         ],
+         [
+          68,
+          40
+         ],
+         [
+          71,
+          35
+         ],
+         [
+          69,
+          24
+         ],
+         [
+          57,
+          25
+         ],
+         [
+          50,
+          27
+         ],
+         [
+          48,
+          29.5
+         ],
+         [
+          36,
+          28
+         ],
+         [
+          24.5,
+          28
+         ],
+         [
+          24.5,
+          32.5
+         ],
+         [
+          26.5,
+          34
+         ],
+         [
+          26.5,
+          36
+         ],
+         [
+          24.5,
+          36
+         ],
+         [
+          21,
+          36
+         ],
+         [
+          19.5,
+          39
+         ],
+         [
+          19.3,
+          42
+         ]
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "year": -301,
+     "label": "Antigonid kingdom",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          19.3,
+          42
+         ],
+         [
+          26,
+          42
+         ],
+         [
+          26,
+          40.5
+         ],
+         [
+          24,
+          37.5
+         ],
+         [
+          21,
+          37
+         ],
+         [
+          19.5,
+          39
+         ],
+         [
+          19.3,
+          42
+         ]
+        ]
+       ]
+      ]
+     }
+    }
+   ],
+   "rulers": [
+    {
+     "name": "Perdiccas II",
+     "title": "king",
+     "from_year": -454,
+     "to_year": -413
+    },
+    {
+     "name": "Archelaus I",
+     "title": "king",
+     "from_year": -413,
+     "to_year": -399
+    },
+    {
+     "description": "Several short reigns",
+     "from_year": -399,
+     "to_year": -393,
+     "kind": "institution"
+    },
+    {
+     "name": "Amyntas III",
+     "title": "king",
+     "from_year": -393,
+     "to_year": -370
+    },
+    {
+     "description": "Alexander II, then Perdiccas III",
+     "from_year": -370,
+     "to_year": -359,
+     "kind": "group or unclear"
+    },
+    {
+     "name": "Philip II",
+     "title": "king",
+     "from_year": -359,
+     "to_year": -336
+    },
+    {
+     "name": "Alexander the Great",
+     "title": "king",
+     "from_year": -336,
+     "to_year": -323
+    },
+    {
+     "description": "Philip III and Alexander IV, under regents",
+     "from_year": -323,
+     "to_year": -305,
+     "kind": "group or unclear"
+    },
+    {
+     "name": "Cassander",
+     "title": "king",
+     "from_year": -305,
+     "to_year": -297
+    },
+    {
+     "description": "A contested throne",
+     "from_year": -297,
+     "to_year": -277,
+     "kind": "institution"
+    },
+    {
+     "name": "Antigonus II Gonatas",
+     "title": "king",
+     "from_year": -277,
+     "to_year": -239
+    },
+    {
+     "name": "Demetrius II",
+     "title": "king",
+     "from_year": -239,
+     "to_year": -229
+    },
+    {
+     "name": "Antigonus III Doson",
+     "title": "king",
+     "from_year": -229,
+     "to_year": -221
+    },
+    {
+     "name": "Philip V",
+     "title": "king",
+     "from_year": -221,
+     "to_year": -179
+    },
+    {
+     "name": "Perseus",
+     "title": "king",
+     "from_year": -179,
+     "to_year": -168
+    }
+   ]
+  },
+  {
+   "key": "persia",
+   "name": "Persian Empire",
+   "start_year": -550,
+   "end_year": -330,
+   "end_note": null,
+   "colour": "#d08a1e",
+   "summary": "The Achaemenid Empire founded by Cyrus the Great, the largest empire of its time, stretching from Egypt to the Indus. It invaded Greece twice and was conquered by Alexander.",
+   "government": null,
+   "key_figures": [
+    {
+     "name": "Cyrus the Great",
+     "dates_note": "c. 600–530 BCE"
+    },
+    {
+     "name": "Darius I",
+     "dates_note": "c. 550–486 BCE"
+    },
+    {
+     "name": "Xerxes I",
+     "dates_note": "c. 518–465 BCE"
+    },
+    {
+     "name": "Darius III",
+     "dates_note": "c. 380–330 BCE"
+    }
+   ],
+   "snapshots": [
+    {
+     "year": -550,
+     "label": "Rise of Cyrus",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          44,
+          40
+         ],
+         [
+          50,
+          40
+         ],
+         [
+          56,
+          38
+         ],
+         [
+          62,
+          34
+         ],
+         [
+          60,
+          27
+         ],
+         [
+          52,
+          27
+         ],
+         [
+          48,
+          30
+         ],
+         [
+          44,
+          33
+         ],
+         [
+          44,
+          40
+         ]
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "year": -546,
+     "label": "Conquers Lydia",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          26,
+          42
+         ],
+         [
+          35,
+          42.3
+         ],
+         [
+          41.5,
+          41.5
+         ],
+         [
+          50,
+          42
+         ],
+         [
+          60,
+          42
+         ],
+         [
+          66,
+          38
+         ],
+         [
+          64,
+          28
+         ],
+         [
+          57,
+          25
+         ],
+         [
+          50,
+          27
+         ],
+         [
+          48,
+          30
+         ],
+         [
+          44,
+          32
+         ],
+         [
+          38,
+          32
+         ],
+         [
+          36,
+          36.7
+         ],
+         [
+          30,
+          36
+         ],
+         [
+          26,
+          36.8
+         ],
+         [
+          26,
+          42
+         ]
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "year": -539,
+     "label": "Takes Babylon",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          26,
+          42
+         ],
+         [
+          28.9,
+          41.2
+         ],
+         [
+          35,
+          42.3
+         ],
+         [
+          41.5,
+          41.5
+         ],
+         [
+          50,
+          42
+         ],
+         [
+          60,
+          44
+         ],
+         [
+          68,
+          40
+         ],
+         [
+          71,
+          35
+         ],
+         [
+          69,
+          24
+         ],
+         [
+          57,
+          25
+         ],
+         [
+          50,
+          27
+         ],
+         [
+          48,
+          29.5
+         ],
+         [
+          36,
+          28
+         ],
+         [
+          34.5,
+          31
+         ],
+         [
+          33.7,
+          36
+         ],
+         [
+          26,
+          36.8
+         ],
+         [
+          26,
+          42
+         ]
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "year": -525,
+     "label": "Conquers Egypt",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          26,
+          42
+         ],
+         [
+          28.9,
+          41.2
+         ],
+         [
+          35,
+          42.3
+         ],
+         [
+          41.5,
+          41.5
+         ],
+         [
+          50,
+          42
+         ],
+         [
+          60,
+          44
+         ],
+         [
+          68,
+          40
+         ],
+         [
+          71,
+          35
+         ],
+         [
+          69,
+          24
+         ],
+         [
+          57,
+          25
+         ],
+         [
+          50,
+          27
+         ],
+         [
+          48,
+          29.5
+         ],
+         [
+          36,
+          28
+         ],
+         [
+          24.5,
+          28
+         ],
+         [
+          24.5,
+          32.5
+         ],
+         [
+          26.5,
+          34
+         ],
+         [
+          26.5,
+          36.8
+         ],
+         [
+          26,
+          40
+         ],
+         [
+          26,
+          42
+         ]
+        ]
+       ]
+      ]
+     }
+    }
+   ],
+   "rulers": [
+    {
+     "name": "Cyrus the Great",
+     "title": "king of kings",
+     "from_year": -559,
+     "to_year": -530
+    },
+    {
+     "name": "Cambyses II",
+     "title": "king of kings",
+     "from_year": -530,
+     "to_year": -522
+    },
+    {
+     "name": "Darius I",
+     "title": "king of kings",
+     "from_year": -522,
+     "to_year": -486
+    },
+    {
+     "name": "Xerxes I",
+     "title": "king of kings",
+     "from_year": -486,
+     "to_year": -465
+    },
+    {
+     "name": "Artaxerxes I",
+     "title": "king of kings",
+     "from_year": -465,
+     "to_year": -424
+    },
+    {
+     "name": "Darius II",
+     "title": "king of kings",
+     "from_year": -423,
+     "to_year": -404
+    },
+    {
+     "name": "Artaxerxes II",
+     "title": "king of kings",
+     "from_year": -404,
+     "to_year": -358
+    },
+    {
+     "name": "Artaxerxes III",
+     "title": "king of kings",
+     "from_year": -358,
+     "to_year": -338
+    },
+    {
+     "name": "Artaxerxes IV",
+     "title": "king of kings",
+     "from_year": -338,
+     "to_year": -336
+    },
+    {
+     "name": "Darius III",
+     "title": "king of kings",
+     "from_year": -336,
+     "to_year": -330
+    }
+   ]
+  },
+  {
+   "key": "egypt",
+   "name": "Egypt",
+   "start_year": -800,
+   "end_year": -525,
+   "end_note": null,
+   "colour": "#8a8a1e",
+   "summary": "The ancient kingdom of the Nile, in its late period. Conquered by Persia in 525 BCE.",
+   "government": null,
+   "key_figures": [
+    {
+     "name": "Psamtik I",
+     "dates_note": "reigned 664–610 BCE"
+    },
+    {
+     "name": "Necho II",
+     "dates_note": "reigned 610–595 BCE"
+    },
+    {
+     "name": "Amasis II",
+     "dates_note": "reigned 570–526 BCE"
+    }
+   ],
+   "snapshots": [
+    {
+     "year": -800,
+     "label": "Late Period",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          24.5,
+          22
+         ],
+         [
+          24.5,
+          31.8
+         ],
+         [
+          34.3,
+          31.5
+         ],
+         [
+          35,
+          28
+         ],
+         [
+          33,
+          22
+         ],
+         [
+          24.5,
+          22
+         ]
+        ]
+       ]
+      ]
+     }
+    }
+   ],
+   "rulers": [
+    {
+     "description": "Rival Libyan pharaohs (22nd and 23rd dynasties)",
+     "from_year": -800,
+     "to_year": -744,
+     "kind": "institution"
+    },
+    {
+     "name": "Piye",
+     "title": "pharaoh (Kushite)",
+     "from_year": -744,
+     "to_year": -714
+    },
+    {
+     "description": "Shabaka, then Shebitku",
+     "from_year": -714,
+     "to_year": -690,
+     "kind": "group or unclear"
+    },
+    {
+     "name": "Taharqa",
+     "title": "pharaoh",
+     "from_year": -690,
+     "to_year": -664
+    },
+    {
+     "name": "Psamtik I",
+     "title": "pharaoh",
+     "from_year": -664,
+     "to_year": -610
+    },
+    {
+     "name": "Necho II",
+     "title": "pharaoh",
+     "from_year": -610,
+     "to_year": -595
+    },
+    {
+     "name": "Psamtik II",
+     "title": "pharaoh",
+     "from_year": -595,
+     "to_year": -589
+    },
+    {
+     "name": "Apries",
+     "title": "pharaoh",
+     "from_year": -589,
+     "to_year": -570
+    },
+    {
+     "name": "Amasis II",
+     "title": "pharaoh",
+     "from_year": -570,
+     "to_year": -526
+    },
+    {
+     "name": "Psamtik III",
+     "title": "pharaoh",
+     "from_year": -526,
+     "to_year": -525
+    }
+   ]
+  },
+  {
+   "key": "phoenicia",
+   "name": "Phoenicia",
+   "start_year": -800,
+   "end_year": -539,
+   "end_note": null,
+   "colour": "#a33b6b",
+   "summary": "Seafaring city-states such as Tyre and Sidon. They spread an influential alphabet and founded Carthage.",
+   "government": "separate kings in Tyre, Sidon and Byblos",
+   "key_figures": [
+    {
+     "name": "Hiram I of Tyre",
+     "dates_note": "reigned c. 980–947 BCE"
+    },
+    {
+     "name": "Ithobaal I",
+     "dates_note": "reigned c. 887–856 BCE"
+    }
+   ],
+   "snapshots": [
+    {
+     "year": -800,
+     "label": "City-states",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          35,
+          33
+         ],
+         [
+          36,
+          35
+         ],
+         [
+          36.6,
+          34.6
+         ],
+         [
+          35.4,
+          32.8
+         ],
+         [
+          35,
+          33
+         ]
+        ]
+       ]
+      ]
+     }
+    }
+   ],
+   "rulers": []
+  },
+  {
+   "key": "ptolemies",
+   "name": "Ptolemaic Egypt",
+   "start_year": -305,
+   "end_year": -30,
+   "end_note": null,
+   "colour": "#b39b1d",
+   "summary": "A Greek dynasty ruling Egypt after Alexander, from Alexandria, the great centre of learning of its day.",
+   "government": null,
+   "key_figures": [
+    {
+     "name": "Ptolemy I Soter",
+     "dates_note": "c. 367–282 BCE"
+    },
+    {
+     "name": "Ptolemy II",
+     "dates_note": "309–246 BCE"
+    },
+    {
+     "name": "Cleopatra VII",
+     "dates_note": "69–30 BCE"
+    }
+   ],
+   "snapshots": [
+    {
+     "year": -305,
+     "label": "Kingdom",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          19.5,
+          22
+         ],
+         [
+          19.5,
+          33.2
+         ],
+         [
+          26,
+          33
+         ],
+         [
+          32,
+          35.9
+         ],
+         [
+          35,
+          35.9
+         ],
+         [
+          36,
+          33
+         ],
+         [
+          35.5,
+          28
+         ],
+         [
+          33,
+          22
+         ],
+         [
+          19.5,
+          22
+         ]
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "year": -200,
+     "label": "Loses the Levant",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          19.5,
+          22
+         ],
+         [
+          19.5,
+          33.2
+         ],
+         [
+          26,
+          33
+         ],
+         [
+          32,
+          35.9
+         ],
+         [
+          35,
+          35.9
+         ],
+         [
+          35,
+          34.4
+         ],
+         [
+          34.3,
+          31.3
+         ],
+         [
+          35,
+          28
+         ],
+         [
+          33,
+          22
+         ],
+         [
+          19.5,
+          22
+         ]
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "year": -96,
+     "label": "Loses Cyrene",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          25,
+          22
+         ],
+         [
+          25,
+          31.8
+         ],
+         [
+          32,
+          35.9
+         ],
+         [
+          35,
+          35.9
+         ],
+         [
+          35,
+          34.4
+         ],
+         [
+          34.3,
+          31.3
+         ],
+         [
+          35,
+          28
+         ],
+         [
+          33,
+          22
+         ],
+         [
+          25,
+          22
+         ]
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "year": -58,
+     "label": "Loses Cyprus",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          25,
+          22
+         ],
+         [
+          25,
+          31.8
+         ],
+         [
+          34.3,
+          31.3
+         ],
+         [
+          35,
+          28
+         ],
+         [
+          33,
+          22
+         ],
+         [
+          25,
+          22
+         ]
+        ]
+       ]
+      ]
+     }
+    }
+   ],
+   "rulers": [
+    {
+     "name": "Ptolemy I Soter",
+     "title": "king",
+     "from_year": -305,
+     "to_year": -282
+    },
+    {
+     "name": "Ptolemy II Philadelphus",
+     "title": "king",
+     "from_year": -282,
+     "to_year": -246
+    },
+    {
+     "name": "Ptolemy III Euergetes",
+     "title": "king",
+     "from_year": -246,
+     "to_year": -222
+    },
+    {
+     "name": "Ptolemy IV Philopator",
+     "title": "king",
+     "from_year": -222,
+     "to_year": -204
+    },
+    {
+     "name": "Ptolemy V Epiphanes",
+     "title": "king",
+     "from_year": -204,
+     "to_year": -180
+    },
+    {
+     "name": "Ptolemy VI Philometor",
+     "title": "king",
+     "from_year": -180,
+     "to_year": -145
+    },
+    {
+     "name": "Ptolemy VIII",
+     "title": "king",
+     "from_year": -145,
+     "to_year": -116
+    },
+    {
+     "description": "Ptolemy IX, Ptolemy X and Cleopatra III (disputed)",
+     "from_year": -116,
+     "to_year": -80,
+     "kind": "group or unclear"
+    },
+    {
+     "name": "Ptolemy XII Auletes",
+     "title": "king",
+     "from_year": -80,
+     "to_year": -51
+    },
+    {
+     "name": "Cleopatra VII",
+     "title": "king",
+     "from_year": -51,
+     "to_year": -30
+    }
+   ]
+  },
+  {
+   "key": "seleucids",
+   "name": "Seleucid Empire",
+   "start_year": -312,
+   "end_year": -63,
+   "end_note": null,
+   "colour": "#a0522d",
+   "summary": "The largest of Alexander's successor states, stretching east from Syria into Iran. It slowly lost ground to Rome and Parthia.",
+   "government": null,
+   "key_figures": [
+    {
+     "name": "Seleucus I",
+     "dates_note": "c. 358–281 BCE"
+    },
+    {
+     "name": "Antiochus III",
+     "dates_note": "c. 241–187 BCE"
+    },
+    {
+     "name": "Antiochus IV",
+     "dates_note": "c. 215–164 BCE"
+    }
+   ],
+   "snapshots": [
+    {
+     "year": -312,
+     "label": "Kingdom",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          36,
+          38
+         ],
+         [
+          50,
+          38
+         ],
+         [
+          60,
+          40
+         ],
+         [
+          68,
+          38
+         ],
+         [
+          70,
+          30
+         ],
+         [
+          58,
+          25
+         ],
+         [
+          48,
+          29
+         ],
+         [
+          37,
+          32
+         ],
+         [
+          36,
+          38
+         ]
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "year": -301,
+     "label": "After Ipsus",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          28,
+          42
+         ],
+         [
+          35,
+          42.3
+         ],
+         [
+          41.5,
+          41.5
+         ],
+         [
+          50,
+          42
+         ],
+         [
+          60,
+          42
+         ],
+         [
+          66,
+          38
+         ],
+         [
+          64,
+          30
+         ],
+         [
+          57,
+          25
+         ],
+         [
+          50,
+          27
+         ],
+         [
+          48,
+          29.5
+         ],
+         [
+          36,
+          28
+         ],
+         [
+          36,
+          33
+         ],
+         [
+          33.7,
+          36
+         ],
+         [
+          28,
+          36.5
+         ],
+         [
+          28,
+          42
+         ]
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "year": -200,
+     "label": "Takes the Levant",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          30,
+          39
+         ],
+         [
+          36,
+          40
+         ],
+         [
+          45,
+          40
+         ],
+         [
+          55,
+          39
+         ],
+         [
+          60,
+          36
+         ],
+         [
+          57,
+          26
+         ],
+         [
+          50,
+          27
+         ],
+         [
+          48,
+          29.5
+         ],
+         [
+          35.5,
+          29.5
+         ],
+         [
+          34.3,
+          31.3
+         ],
+         [
+          35,
+          34
+         ],
+         [
+          30,
+          36.3
+         ],
+         [
+          30,
+          39
+         ]
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "year": -188,
+     "label": "After Apamea",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          35,
+          38.5
+         ],
+         [
+          45,
+          38.5
+         ],
+         [
+          52,
+          37
+         ],
+         [
+          56,
+          32
+         ],
+         [
+          52,
+          27
+         ],
+         [
+          48,
+          29.5
+         ],
+         [
+          35.5,
+          29.5
+         ],
+         [
+          34.3,
+          31.3
+         ],
+         [
+          35,
+          34
+         ],
+         [
+          34.5,
+          36.7
+         ],
+         [
+          35,
+          38.5
+         ]
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "year": -100,
+     "label": "Rump state",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          35.5,
+          37
+         ],
+         [
+          39,
+          37
+         ],
+         [
+          39,
+          33.5
+         ],
+         [
+          35.5,
+          33.5
+         ],
+         [
+          35.5,
+          37
+         ]
+        ]
+       ]
+      ]
+     }
+    }
+   ],
+   "rulers": [
+    {
+     "name": "Seleucus I Nicator",
+     "title": "king",
+     "from_year": -312,
+     "to_year": -281
+    },
+    {
+     "name": "Antiochus I",
+     "title": "king",
+     "from_year": -281,
+     "to_year": -261
+    },
+    {
+     "name": "Antiochus II",
+     "title": "king",
+     "from_year": -261,
+     "to_year": -246
+    },
+    {
+     "name": "Seleucus II",
+     "title": "king",
+     "from_year": -246,
+     "to_year": -225
+    },
+    {
+     "name": "Seleucus III",
+     "title": "king",
+     "from_year": -225,
+     "to_year": -223
+    },
+    {
+     "name": "Antiochus III the Great",
+     "title": "king",
+     "from_year": -223,
+     "to_year": -187
+    },
+    {
+     "name": "Seleucus IV",
+     "title": "king",
+     "from_year": -187,
+     "to_year": -175
+    },
+    {
+     "name": "Antiochus IV Epiphanes",
+     "title": "king",
+     "from_year": -175,
+     "to_year": -164
+    },
+    {
+     "description": "Rival kings in a long decline",
+     "from_year": -164,
+     "to_year": -63,
+     "kind": "institution"
+    }
+   ]
+  },
+  {
+   "key": "byzantium",
+   "name": "Eastern Roman Empire",
+   "start_year": 395,
+   "end_year": null,
+   "end_note": "continues beyond 500 CE",
+   "colour": "#8e2b6f",
+   "summary": "The eastern half of the Roman Empire, ruled from Constantinople. It outlived the West by nearly a thousand years.",
+   "government": null,
+   "key_figures": [
+    {
+     "name": "Theodosius I",
+     "dates_note": "347–395 CE"
+    },
+    {
+     "name": "Theodosius II",
+     "dates_note": "401–450 CE"
+    },
+    {
+     "name": "Zeno",
+     "dates_note": "c. 425–491 CE"
+    },
+    {
+     "name": "Anastasius I",
+     "dates_note": "c. 431–518 CE"
+    }
+   ],
+   "snapshots": [
+    {
+     "year": 395,
+     "label": "Empire",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          19,
+          42
+         ],
+         [
+          20,
+          45.5
+         ],
+         [
+          25,
+          47.8
+         ],
+         [
+          29.5,
+          45.5
+         ],
+         [
+          29,
+          43
+         ],
+         [
+          28.8,
+          41.3
+         ],
+         [
+          32,
+          41.6
+         ],
+         [
+          35,
+          42.3
+         ],
+         [
+          41.5,
+          41.5
+         ],
+         [
+          41,
+          36
+         ],
+         [
+          45,
+          31
+         ],
+         [
+          38,
+          32
+         ],
+         [
+          35,
+          28
+         ],
+         [
+          30,
+          28
+         ],
+         [
+          25,
+          30.5
+         ],
+         [
+          20.3,
+          30.2
+         ],
+         [
+          23,
+          33
+         ],
+         [
+          20.5,
+          36
+         ],
+         [
+          19.8,
+          39.5
+         ],
+         [
+          19,
+          42
+         ]
+        ]
+       ]
+      ]
+     }
+    }
+   ],
+   "rulers": [
+    {
+     "name": "Arcadius",
+     "title": "emperor",
+     "from_year": 395,
+     "to_year": 408
+    },
+    {
+     "name": "Theodosius II",
+     "title": "emperor",
+     "from_year": 408,
+     "to_year": 450
+    },
+    {
+     "name": "Marcian",
+     "title": "emperor",
+     "from_year": 450,
+     "to_year": 457
+    },
+    {
+     "name": "Leo I",
+     "title": "emperor",
+     "from_year": 457,
+     "to_year": 474
+    },
+    {
+     "name": "Zeno",
+     "title": "emperor",
+     "from_year": 474,
+     "to_year": 491
+    },
+    {
+     "name": "Anastasius I",
+     "title": "emperor",
+     "from_year": 491,
+     "to_year": 518
+    }
+   ]
+  },
+  {
+   "key": "vandals",
+   "name": "Vandal Kingdom",
+   "start_year": 429,
+   "end_year": null,
+   "end_note": "continues beyond 500 CE",
+   "colour": "#4d5b6b",
+   "summary": "A Germanic people who crossed from Spain into Africa, took Carthage in 439 CE and sacked Rome in 455.",
+   "government": null,
+   "key_figures": [
+    {
+     "name": "Gaiseric",
+     "dates_note": "c. 389–477 CE"
+    },
+    {
+     "name": "Huneric",
+     "dates_note": "died 484 CE"
+    }
+   ],
+   "snapshots": [
+    {
+     "year": 429,
+     "label": "Landing in Africa",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          -2,
+          35.8
+         ],
+         [
+          6,
+          37.2
+         ],
+         [
+          6,
+          34
+         ],
+         [
+          -2,
+          34.2
+         ],
+         [
+          -2,
+          35.8
+         ]
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "year": 439,
+     "label": "Takes Carthage",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          1,
+          36.5
+         ],
+         [
+          11.5,
+          37.5
+         ],
+         [
+          11.5,
+          32.5
+         ],
+         [
+          1,
+          34.5
+         ],
+         [
+          1,
+          36.5
+         ]
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "year": 455,
+     "label": "Sea power",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          1,
+          36.5
+         ],
+         [
+          11.5,
+          37.5
+         ],
+         [
+          11.5,
+          32.5
+         ],
+         [
+          1,
+          34.5
+         ],
+         [
+          1,
+          36.5
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          7.9,
+          43.2
+         ],
+         [
+          10,
+          43.2
+         ],
+         [
+          10,
+          38.7
+         ],
+         [
+          7.9,
+          38.7
+         ],
+         [
+          7.9,
+          43.2
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          1,
+          40.2
+         ],
+         [
+          3.6,
+          40.2
+         ],
+         [
+          3.6,
+          38.6
+         ],
+         [
+          1,
+          38.6
+         ],
+         [
+          1,
+          40.2
+         ]
+        ]
+       ]
+      ]
+     }
+    }
+   ],
+   "rulers": [
+    {
+     "name": "Gaiseric",
+     "title": "king",
+     "from_year": 428,
+     "to_year": 477
+    },
+    {
+     "name": "Huneric",
+     "title": "king",
+     "from_year": 477,
+     "to_year": 484
+    },
+    {
+     "name": "Gunthamund",
+     "title": "king",
+     "from_year": 484,
+     "to_year": 496
+    },
+    {
+     "name": "Thrasamund",
+     "title": "king",
+     "from_year": 496,
+     "to_year": 523
+    }
+   ]
+  },
+  {
+   "key": "visigoths",
+   "name": "Visigothic Kingdom",
+   "start_year": 418,
+   "end_year": null,
+   "end_note": "continues beyond 500 CE",
+   "colour": "#8a6d3b",
+   "summary": "A Germanic people who sacked Rome in 410 CE, then settled in Gaul and Spain.",
+   "government": null,
+   "key_figures": [
+    {
+     "name": "Alaric I",
+     "dates_note": "c. 370–410 CE"
+    },
+    {
+     "name": "Euric",
+     "dates_note": "c. 440–484 CE"
+    }
+   ],
+   "snapshots": [
+    {
+     "year": 418,
+     "label": "Aquitaine",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          -1.5,
+          43.3
+         ],
+         [
+          -1.5,
+          46
+         ],
+         [
+          3,
+          46
+         ],
+         [
+          3,
+          43
+         ],
+         [
+          -1.5,
+          43.3
+         ]
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "year": 475,
+     "label": "Gaul and Spain",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          -9,
+          36
+         ],
+         [
+          -9,
+          42
+         ],
+         [
+          -1.5,
+          43.4
+         ],
+         [
+          3.4,
+          42.4
+         ],
+         [
+          0.5,
+          39
+         ],
+         [
+          -1.5,
+          36.3
+         ],
+         [
+          -9,
+          36
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          -1.5,
+          43.3
+         ],
+         [
+          -1.5,
+          47.5
+         ],
+         [
+          3,
+          47.5
+         ],
+         [
+          5.5,
+          44
+         ],
+         [
+          6,
+          43
+         ],
+         [
+          3,
+          42.3
+         ],
+         [
+          -1.5,
+          43.3
+         ]
+        ]
+       ]
+      ]
+     }
+    }
+   ],
+   "rulers": [
+    {
+     "name": "Wallia",
+     "title": "king",
+     "from_year": 415,
+     "to_year": 418
+    },
+    {
+     "name": "Theodoric I",
+     "title": "king",
+     "from_year": 418,
+     "to_year": 451
+    },
+    {
+     "name": "Thorismund",
+     "title": "king",
+     "from_year": 451,
+     "to_year": 453
+    },
+    {
+     "name": "Theodoric II",
+     "title": "king",
+     "from_year": 453,
+     "to_year": 466
+    },
+    {
+     "name": "Euric",
+     "title": "king",
+     "from_year": 466,
+     "to_year": 484
+    },
+    {
+     "name": "Alaric II",
+     "title": "king",
+     "from_year": 484,
+     "to_year": 507
+    }
+   ]
+  },
+  {
+   "key": "odoacer",
+   "name": "Kingdom of Odoacer",
+   "start_year": 476,
+   "end_year": 493,
+   "end_note": null,
+   "colour": "#5e7a3a",
+   "summary": "Italy under Odoacer, the general who deposed the last western emperor in 476 CE.",
+   "government": null,
+   "key_figures": [
+    {
+     "name": "Odoacer",
+     "dates_note": "c. 433–493 CE"
+    }
+   ],
+   "snapshots": [
+    {
+     "year": 476,
+     "label": "Kingdom",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          7,
+          46.5
+         ],
+         [
+          14,
+          46.5
+         ],
+         [
+          14,
+          43.5
+         ],
+         [
+          19,
+          40.2
+         ],
+         [
+          16.5,
+          36.3
+         ],
+         [
+          12,
+          36.3
+         ],
+         [
+          8,
+          38.6
+         ],
+         [
+          7.5,
+          43.5
+         ],
+         [
+          7,
+          46.5
+         ]
+        ]
+       ]
+      ]
+     }
+    }
+   ],
+   "rulers": [
+    {
+     "name": "Odoacer",
+     "title": "king of Italy",
+     "from_year": 476,
+     "to_year": 493
+    }
+   ]
+  },
+  {
+   "key": "ostrogoths",
+   "name": "Ostrogothic Kingdom",
+   "start_year": 493,
+   "end_year": null,
+   "end_note": "continues beyond 500 CE",
+   "colour": "#3f6f8f",
+   "summary": "A Gothic kingdom in Italy under Theodoric the Great.",
+   "government": null,
+   "key_figures": [
+    {
+     "name": "Theodoric the Great",
+     "dates_note": "454–526 CE"
+    }
+   ],
+   "snapshots": [
+    {
+     "year": 493,
+     "label": "Kingdom",
+     "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          7,
+          46.5
+         ],
+         [
+          14,
+          46.5
+         ],
+         [
+          14,
+          43.5
+         ],
+         [
+          19,
+          40.2
+         ],
+         [
+          16.5,
+          36.3
+         ],
+         [
+          12,
+          36.3
+         ],
+         [
+          8,
+          38.6
+         ],
+         [
+          7.5,
+          43.5
+         ],
+         [
+          7,
+          46.5
+         ]
+        ]
+       ]
+      ]
+     }
+    }
+   ],
+   "rulers": [
+    {
+     "name": "Theodoric the Great",
+     "title": "king",
+     "from_year": 493,
+     "to_year": 526
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "title": "Founding of Rome",
+   "category": "leader",
+   "start_year": -753,
+   "end_year": -753,
+   "is_circa": true,
+   "place": {
+    "name": "Rome",
+    "lat": 41.9,
+    "lon": 12.5
+   },
+   "summary": "By tradition Romulus founds Rome on the Palatine Hill. The date comes from later Roman writers.",
+   "one_liner": null,
+   "polity_keys": [
+    "rome"
+   ]
+  },
+  {
+   "title": "Homer's Iliad takes shape",
+   "category": "lit",
+   "start_year": -750,
+   "end_year": -750,
+   "is_circa": true,
+   "place": {
+    "name": "Ionia",
+    "lat": 38.4,
+    "lon": 27.1
+   },
+   "summary": "The epic of the Trojan War is composed in Ionia, drawing on centuries of oral poetry.",
+   "one_liner": null,
+   "polity_keys": [
+    "greeks"
+   ]
+  },
+  {
+   "title": "First coins struck in Lydia",
+   "category": "invent",
+   "start_year": -600,
+   "end_year": -600,
+   "is_circa": true,
+   "place": {
+    "name": "Sardis",
+    "lat": 38.5,
+    "lon": 28
+   },
+   "summary": "Lydia mints coins of electrum, an idea quickly copied by Greek cities.",
+   "one_liner": null,
+   "polity_keys": []
+  },
+  {
+   "title": "Second Temple completed",
+   "category": "arch",
+   "start_year": -515,
+   "end_year": -515,
+   "is_circa": false,
+   "place": {
+    "name": "Jerusalem",
+    "lat": 31.8,
+    "lon": 35.2
+   },
+   "summary": "Jews returning from Babylon rebuild the Temple in Jerusalem under Persian rule.",
+   "one_liner": null,
+   "polity_keys": [
+    "persia"
+   ]
+  },
+  {
+   "title": "Roman Republic founded",
+   "category": "leader",
+   "start_year": -509,
+   "end_year": -509,
+   "is_circa": true,
+   "place": {
+    "name": "Rome",
+    "lat": 41.9,
+    "lon": 12.5
+   },
+   "summary": "Romans expel their last king and choose two consuls each year instead.",
+   "one_liner": null,
+   "polity_keys": [
+    "rome"
+   ]
+  },
+  {
+   "title": "Battle of Marathon",
+   "category": "war",
+   "start_year": -490,
+   "end_year": -490,
+   "is_circa": false,
+   "place": {
+    "name": "Marathon",
+    "lat": 38.1,
+    "lon": 24
+   },
+   "summary": "Athens defeats the first Persian invasion of Greece.",
+   "one_liner": null,
+   "polity_keys": [
+    "greeks"
+   ]
+  },
+  {
+   "title": "Battle of Salamis",
+   "category": "war",
+   "start_year": -480,
+   "end_year": -480,
+   "is_circa": false,
+   "place": {
+    "name": "Salamis",
+    "lat": 37.95,
+    "lon": 23.5
+   },
+   "summary": "The Greek fleet destroys Xerxes' navy, ending Persia's hope of conquering Greece.",
+   "one_liner": null,
+   "polity_keys": [
+    "greeks"
+   ]
+  },
+  {
+   "title": "Aeschylus's Oresteia",
+   "category": "lit",
+   "start_year": -458,
+   "end_year": -458,
+   "is_circa": false,
+   "place": {
+    "name": "Athens",
+    "lat": 37.97,
+    "lon": 23.73
+   },
+   "summary": "The only surviving Greek tragic trilogy is staged in Athens.",
+   "one_liner": null,
+   "polity_keys": [
+    "greeks"
+   ]
+  },
+  {
+   "title": "Parthenon begun",
+   "category": "arch",
+   "start_year": -447,
+   "end_year": -447,
+   "is_circa": false,
+   "place": {
+    "name": "Athens",
+    "lat": 37.97,
+    "lon": 23.73
+   },
+   "summary": "Pericles' building programme raises the temple of Athena on the Acropolis.",
+   "one_liner": null,
+   "polity_keys": [
+    "greeks"
+   ]
+  },
+  {
+   "title": "Peloponnesian War",
+   "category": "war",
+   "start_year": -431,
+   "end_year": -404,
+   "is_circa": false,
+   "place": {
+    "name": "Peloponnese",
+    "lat": 37.1,
+    "lon": 22.4
+   },
+   "summary": "Athens and Sparta fight a long war that ends in Athenian defeat.",
+   "one_liner": null,
+   "polity_keys": [
+    "greeks"
+   ]
+  },
+  {
+   "title": "Plato's Republic",
+   "category": "lit",
+   "start_year": -380,
+   "end_year": -380,
+   "is_circa": true,
+   "place": {
+    "name": "Athens",
+    "lat": 38.05,
+    "lon": 23.6
+   },
+   "summary": "Plato sets out his ideal state, a founding text of Western philosophy.",
+   "one_liner": null,
+   "polity_keys": [
+    "greeks"
+   ]
+  },
+  {
+   "title": "Alexander becomes king",
+   "category": "leader",
+   "start_year": -336,
+   "end_year": -336,
+   "is_circa": false,
+   "place": {
+    "name": "Pella",
+    "lat": 40.75,
+    "lon": 22.5
+   },
+   "summary": "After Philip II is murdered, his 20-year-old son takes the throne.",
+   "one_liner": null,
+   "polity_keys": [
+    "macedon"
+   ]
+  },
+  {
+   "title": "Battle of Issus",
+   "category": "war",
+   "start_year": -333,
+   "end_year": -333,
+   "is_circa": false,
+   "place": {
+    "name": "Issus",
+    "lat": 36.8,
+    "lon": 36.2
+   },
+   "summary": "Alexander defeats Darius III and opens the way to Syria and Egypt.",
+   "one_liner": null,
+   "polity_keys": [
+    "macedon"
+   ]
+  },
+  {
+   "title": "Alexandria founded",
+   "category": "arch",
+   "start_year": -331,
+   "end_year": -331,
+   "is_circa": false,
+   "place": {
+    "name": "Alexandria",
+    "lat": 31.2,
+    "lon": 29.9
+   },
+   "summary": "Alexander founds the city that becomes the greatest port of the age.",
+   "one_liner": null,
+   "polity_keys": [
+    "macedon"
+   ]
+  },
+  {
+   "title": "Battle of the Hydaspes",
+   "category": "war",
+   "start_year": -326,
+   "end_year": -326,
+   "is_circa": false,
+   "place": {
+    "name": "Hydaspes River",
+    "lat": 32.7,
+    "lon": 73.5
+   },
+   "summary": "Alexander defeats King Porus in the Punjab, the far eastern edge of his conquests.",
+   "one_liner": null,
+   "polity_keys": [
+    "macedon"
+   ]
+  },
+  {
+   "title": "Appian Way and first aqueduct",
+   "category": "invent",
+   "start_year": -312,
+   "end_year": -312,
+   "is_circa": false,
+   "place": {
+    "name": "Rome",
+    "lat": 41.6,
+    "lon": 13
+   },
+   "summary": "Appius Claudius builds the first great Roman road and the first aqueduct.",
+   "one_liner": null,
+   "polity_keys": [
+    "rome"
+   ]
+  },
+  {
+   "title": "Lighthouse of Alexandria",
+   "category": "arch",
+   "start_year": -280,
+   "end_year": -280,
+   "is_circa": true,
+   "place": {
+    "name": "Alexandria",
+    "lat": 31.21,
+    "lon": 29.88
+   },
+   "summary": "The Pharos, one of the Seven Wonders, guides ships into the harbour.",
+   "one_liner": null,
+   "polity_keys": [
+    "ptolemies"
+   ]
+  },
+  {
+   "title": "Punic Wars",
+   "category": "war",
+   "start_year": -264,
+   "end_year": -146,
+   "is_circa": false,
+   "place": {
+    "name": "Carthage",
+    "lat": 36.85,
+    "lon": 10.3
+   },
+   "summary": "Three wars between Rome and Carthage end with Carthage destroyed.",
+   "one_liner": null,
+   "polity_keys": [
+    "carthage"
+   ]
+  },
+  {
+   "title": "Archimedes' screw",
+   "category": "invent",
+   "start_year": -250,
+   "end_year": -250,
+   "is_circa": true,
+   "place": {
+    "name": "Syracuse",
+    "lat": 37.1,
+    "lon": 15.3
+   },
+   "summary": "Archimedes of Syracuse describes a screw pump for lifting water.",
+   "one_liner": null,
+   "polity_keys": []
+  },
+  {
+   "title": "Eratosthenes measures the Earth",
+   "category": "invent",
+   "start_year": -240,
+   "end_year": -240,
+   "is_circa": true,
+   "place": {
+    "name": "Alexandria",
+    "lat": 31.15,
+    "lon": 29.95
+   },
+   "summary": "Using shadows at two cities, he estimates the Earth's circumference closely.",
+   "one_liner": null,
+   "polity_keys": [
+    "ptolemies"
+   ]
+  },
+  {
+   "title": "Battle of Cannae",
+   "category": "war",
+   "start_year": -216,
+   "end_year": -216,
+   "is_circa": false,
+   "place": {
+    "name": "Cannae",
+    "lat": 41.3,
+    "lon": 16.1
+   },
+   "summary": "Hannibal encircles and destroys a much larger Roman army.",
+   "one_liner": null,
+   "polity_keys": [
+    "carthage"
+   ]
+  },
+  {
+   "title": "Rome destroys Carthage",
+   "category": "war",
+   "start_year": -146,
+   "end_year": -146,
+   "is_circa": false,
+   "place": {
+    "name": "Carthage",
+    "lat": 36.86,
+    "lon": 10.32
+   },
+   "summary": "After a three-year siege, Rome defeats Carthage and burns the city to the ground.",
+   "one_liner": null,
+   "polity_keys": [
+    "carthage"
+   ]
+  },
+  {
+   "title": "Antikythera mechanism made",
+   "category": "invent",
+   "start_year": -100,
+   "end_year": -100,
+   "is_circa": true,
+   "place": {
+    "name": "Antikythera",
+    "lat": 35.9,
+    "lon": 23.3
+   },
+   "summary": "A bronze geared device that models the movements of the sky.",
+   "one_liner": null,
+   "polity_keys": []
+  },
+  {
+   "title": "Caesar crosses to Britain",
+   "category": "war",
+   "start_year": -55,
+   "end_year": -55,
+   "is_circa": false,
+   "place": {
+    "name": "Kent coast",
+    "lat": 51.1,
+    "lon": 1.2
+   },
+   "summary": "Julius Caesar leads the first Roman expedition across the Channel.",
+   "one_liner": null,
+   "polity_keys": [
+    "rome"
+   ]
+  },
+  {
+   "title": "Caesar assassinated",
+   "category": "leader",
+   "start_year": -44,
+   "end_year": -44,
+   "is_circa": false,
+   "place": {
+    "name": "Rome",
+    "lat": 41.89,
+    "lon": 12.48
+   },
+   "summary": "Senators kill Julius Caesar on the Ides of March, sparking new civil wars.",
+   "one_liner": null,
+   "polity_keys": [
+    "rome"
+   ]
+  },
+  {
+   "title": "Battle of Actium",
+   "category": "war",
+   "start_year": -31,
+   "end_year": -31,
+   "is_circa": false,
+   "place": {
+    "name": "Actium",
+    "lat": 38.95,
+    "lon": 20.7
+   },
+   "summary": "Octavian defeats Antony and Cleopatra at sea.",
+   "one_liner": null,
+   "polity_keys": [
+    "rome"
+   ]
+  },
+  {
+   "title": "Egypt becomes Roman",
+   "category": "leader",
+   "start_year": -30,
+   "end_year": -30,
+   "is_circa": false,
+   "place": {
+    "name": "Alexandria",
+    "lat": 31.2,
+    "lon": 29.9
+   },
+   "summary": "Cleopatra dies and Egypt is annexed by Rome.",
+   "one_liner": null,
+   "polity_keys": [
+    "ptolemies"
+   ]
+  },
+  {
+   "title": "Augustus first emperor",
+   "category": "leader",
+   "start_year": -27,
+   "end_year": -27,
+   "is_circa": false,
+   "place": {
+    "name": "Rome",
+    "lat": 41.9,
+    "lon": 12.5
+   },
+   "summary": "Octavian takes the name Augustus; the Republic becomes an empire.",
+   "one_liner": null,
+   "polity_keys": [
+    "rome"
+   ]
+  },
+  {
+   "title": "Virgil's Aeneid",
+   "category": "lit",
+   "start_year": -19,
+   "end_year": -19,
+   "is_circa": false,
+   "place": {
+    "name": "Rome",
+    "lat": 41.9,
+    "lon": 12.5
+   },
+   "summary": "Rome's national epic is published after Virgil's death.",
+   "one_liner": null,
+   "polity_keys": [
+    "rome"
+   ]
+  },
+  {
+   "title": "Colosseum opens",
+   "category": "arch",
+   "start_year": 80,
+   "end_year": 80,
+   "is_circa": false,
+   "place": {
+    "name": "Rome",
+    "lat": 41.89,
+    "lon": 12.49
+   },
+   "summary": "The great amphitheatre opens with 100 days of games.",
+   "one_liner": null,
+   "polity_keys": [
+    "rome"
+   ]
+  },
+  {
+   "title": "Hadrian's Wall begun",
+   "category": "arch",
+   "start_year": 122,
+   "end_year": 122,
+   "is_circa": false,
+   "place": {
+    "name": "Hadrian's Wall",
+    "lat": 55,
+    "lon": -2.3
+   },
+   "summary": "Rome builds a wall across northern Britain to mark the empire's edge.",
+   "one_liner": null,
+   "polity_keys": [
+    "rome"
+   ]
+  },
+  {
+   "title": "Pantheon rebuilt",
+   "category": "arch",
+   "start_year": 126,
+   "end_year": 126,
+   "is_circa": true,
+   "place": {
+    "name": "Rome",
+    "lat": 41.9,
+    "lon": 12.48
+   },
+   "summary": "Hadrian rebuilds the temple with its record-breaking concrete dome.",
+   "one_liner": null,
+   "polity_keys": [
+    "rome"
+   ]
+  },
+  {
+   "title": "Constantinople founded",
+   "category": "leader",
+   "start_year": 330,
+   "end_year": 330,
+   "is_circa": false,
+   "place": {
+    "name": "Constantinople",
+    "lat": 41.01,
+    "lon": 28.97
+   },
+   "summary": "Constantine moves the capital east to the old city of Byzantium.",
+   "one_liner": null,
+   "polity_keys": [
+    "rome"
+   ]
+  },
+  {
+   "title": "Augustine's Confessions",
+   "category": "lit",
+   "start_year": 397,
+   "end_year": 397,
+   "is_circa": true,
+   "place": {
+    "name": "Hippo Regius",
+    "lat": 36.9,
+    "lon": 7.75
+   },
+   "summary": "The bishop of Hippo writes the first great autobiography of the West.",
+   "one_liner": null,
+   "polity_keys": [
+    "rome"
+   ]
+  },
+  {
+   "title": "Visigoths sack Rome",
+   "category": "war",
+   "start_year": 410,
+   "end_year": 410,
+   "is_circa": false,
+   "place": {
+    "name": "Rome",
+    "lat": 41.9,
+    "lon": 12.5
+   },
+   "summary": "Alaric's army plunders Rome, shocking the Roman world.",
+   "one_liner": null,
+   "polity_keys": [
+    "visigoths"
+   ]
+  },
+  {
+   "title": "Battle of the Catalaunian Plains",
+   "category": "war",
+   "start_year": 451,
+   "end_year": 451,
+   "is_circa": false,
+   "place": {
+    "name": "Catalaunian Plains",
+    "lat": 47.6,
+    "lon": 4.3
+   },
+   "summary": "Romans and Goths together halt Attila the Hun in Gaul.",
+   "one_liner": null,
+   "polity_keys": [
+    "rome"
+   ]
+  },
+  {
+   "title": "Last western emperor deposed",
+   "category": "leader",
+   "start_year": 476,
+   "end_year": 476,
+   "is_circa": false,
+   "place": {
+    "name": "Ravenna",
+    "lat": 44.4,
+    "lon": 12.2
+   },
+   "summary": "Odoacer removes Romulus Augustulus; often taken as the end of Rome in the West.",
+   "one_liner": null,
+   "polity_keys": [
+    "odoacer"
+   ]
+  }
+ ]
+}
