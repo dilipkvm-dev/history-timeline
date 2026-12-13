@@ -4,7 +4,8 @@ Rules that apply to every table (see CLAUDE.md):
 
 - Years are signed integers. BCE years are negative and there is no year 0,
   so every year column has a check that refuses 0.
-- Every table has `source` and `licence` columns, and both are required.
+- Every table holding historical content has `source` and `licence` columns,
+  and both are required. User tables (app_user, saved_item, note) do not.
 
 The tables themselves are created by the Alembic migrations in
 `migrations/versions/`. If you change a model here, add a migration too.
@@ -75,6 +76,7 @@ class Polity(SourcedMixin, Base):
         not_year_zero("start_year"),
         not_year_zero("end_year"),
         CheckConstraint("end_year >= start_year", name="years_in_order"),
+        wikidata_id_format(),
     )
 
     id: Mapped[int] = mapped_column(Integer, primary_key=True)
@@ -83,6 +85,7 @@ class Polity(SourcedMixin, Base):
     end_year: Mapped[int | None] = mapped_column(Integer)
     summary: Mapped[str | None] = mapped_column(Text)
     government: Mapped[str | None] = mapped_column(Text)
+    wikidata_id: Mapped[str | None] = mapped_column(String(32), unique=True)
 
 
 class BorderSnapshot(SourcedMixin, Base):
@@ -216,11 +219,13 @@ class Rule(SourcedMixin, Base):
     polity_id: Mapped[int] = mapped_column(
         ForeignKey("polity.id", ondelete="CASCADE"), nullable=False, index=True
     )
+    # The ruler's title, e.g. "king", "emperor" or "dictator".
+    title: Mapped[str | None] = mapped_column(Text)
     from_year: Mapped[int | None] = mapped_column(Integer)
     to_year: Mapped[int | None] = mapped_column(Integer)
 
 
-class AppUser(SourcedMixin, Base):
+class AppUser(Base):
     """Someone using the app. Login details will be added in a later ticket."""
 
     __tablename__ = "app_user"
@@ -232,7 +237,7 @@ class AppUser(SourcedMixin, Base):
     )
 
 
-class SavedItem(SourcedMixin, Base):
+class SavedItem(Base):
     """An event, person, polity or place that a user has saved."""
 
     __tablename__ = "saved_item"
@@ -257,7 +262,7 @@ class SavedItem(SourcedMixin, Base):
     )
 
 
-class Note(SourcedMixin, Base):
+class Note(Base):
     """A user's own note on something they saved."""
 
     __tablename__ = "note"

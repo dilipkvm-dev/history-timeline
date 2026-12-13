@@ -4,7 +4,7 @@ import pytest
 from alembic import command
 from alembic.autogenerate import compare_metadata
 from alembic.migration import MigrationContext
-from sqlalchemy import func, inspect, select
+from sqlalchemy import func, inspect, select, text
 from sqlalchemy.exc import IntegrityError
 
 from app.models import (
@@ -37,7 +37,8 @@ def public_tables(engine) -> set[str]:
     return set(inspect(engine).get_table_names(schema=SCHEMA))
 
 
-EXPECTED_TABLES = {
+# Tables holding historical content: each needs source and licence.
+HISTORICAL_TABLES = {
     "polity",
     "border_snapshot",
     "place",
@@ -46,10 +47,14 @@ EXPECTED_TABLES = {
     "event_polity",
     "event_person",
     "rule",
-    "app_user",
-    "saved_item",
-    "note",
 }
+# Tables holding users' own data: no source or licence.
+USER_TABLES = {"app_user", "saved_item", "note"}
+EXPECTED_TABLES = HISTORICAL_TABLES | USER_TABLES
+
+
+def column_names(engine, table) -> set[str]:
+    return {c["name"] for c in inspect(engine).get_columns(table, schema=SCHEMA)}
 
 
 def test_migrations_create_every_table(migrated_engine):
@@ -57,13 +62,18 @@ def test_migrations_create_every_table(migrated_engine):
     assert EXPECTED_TABLES <= tables
 
 
-def test_every_table_has_source_and_licence(migrated_engine):
+def test_historical_tables_have_source_and_licence(migrated_engine):
     inspector = inspect(migrated_engine)
-    for table in EXPECTED_TABLES:
+    for table in HISTORICAL_TABLES:
         columns = {c["name"]: c for c in inspector.get_columns(table, schema=SCHEMA)}
         for name in ("source", "licence"):
             assert name in columns, f"{table} has no {name} column"
             assert columns[name]["nullable"] is False, f"{table}.{name} is optional"
+
+
+def test_user_tables_have_no_source_or_licence(migrated_engine):
+    for table in USER_TABLES:
+        assert not {"source", "licence"} & column_names(migrated_engine, table), table
 
 
 def test_migrations_match_the_models(migrated_engine):
@@ -87,6 +97,7 @@ def test_insert_and_read_back_one_row_per_table(session):
         end_year=-27,
         summary="Rome before the emperors.",
         government="Republic",
+        wikidata_id="Q17167",
         **SOURCED,
     )
     caesar = Person(
@@ -123,9 +134,14 @@ def test_insert_and_read_back_one_row_per_table(session):
         **SOURCED,
     )
     dictatorship = Rule(
-        person_id=caesar.id, polity_id=rome.id, from_year=-49, to_year=-44, **SOURCED
+        person_id=caesar.id,
+        polity_id=rome.id,
+        title="dictator",
+        from_year=-49,
+        to_year=-44,
+        **SOURCED,
     )
-    user = AppUser(email="reader@example.com", **SOURCED)
+    user = AppUser(email="reader@example.com")
     session.add_all([assassination, snapshot, dictatorship, user])
     session.flush()
 
@@ -135,12 +151,10 @@ def test_insert_and_read_back_one_row_per_table(session):
             EventPerson(event_id=assassination.id, person_id=caesar.id, **SOURCED),
         ]
     )
-    saved = SavedItem(
-        user_id=user.id, item_type="event", item_id=assassination.id, **SOURCED
-    )
+    saved = SavedItem(user_id=user.id, item_type="event", item_id=assassination.id)
     session.add(saved)
     session.flush()
-    session.add(Note(saved_item_id=saved.id, text="Read Plutarch on this.", **SOURCED))
+    session.add(Note(saved_item_id=saved.id, text="Read Plutarch on this."))
     session.flush()
     session.expunge_all()  # forget cached objects, so the reads below hit the database
 
@@ -151,6 +165,7 @@ def test_insert_and_read_back_one_row_per_table(session):
         -27,
     )
     assert got_rome.source == "test fixture" and got_rome.licence == "CC0-1.0"
+    assert got_rome.wikidata_id == "Q17167"
 
     got_caesar = session.scalars(select(Person)).one()
     assert (got_caesar.birth_year, got_caesar.death_year) == (-100, -44)
@@ -177,7 +192,11 @@ def test_insert_and_read_back_one_row_per_table(session):
     assert session.scalars(select(BorderSnapshot.year)).one() == -44
 
     got_rule = session.scalars(select(Rule)).one()
-    assert (got_rule.from_year, got_rule.to_year) == (-49, -44)
+    assert (got_rule.title, got_rule.from_year, got_rule.to_year) == (
+        "dictator",
+        -49,
+        -44,
+    )
 
     assert session.scalars(select(EventPolity)).one().polity_id == got_rome.id
     assert session.scalars(select(EventPerson)).one().person_id == got_caesar.id
@@ -243,19 +262,71 @@ def test_missing_source_is_refused(session):
         session.flush()
 
 
-def test_badly_formed_wikidata_id_is_refused(session):
-    session.add(Person(name="Typo", wikidata_id="1048", **SOURCED))
+@pytest.mark.parametrize("model", [Person, Polity], ids=["person", "polity"])
+def test_badly_formed_wikidata_id_is_refused(session, model):
+    session.add(model(name="Typo", wikidata_id="1048", **SOURCED))
     with pytest.raises(IntegrityError, match="wikidata_id_format"):
         session.flush()
 
 
 def test_unknown_saved_item_type_is_refused(session):
-    user = AppUser(email="someone@example.com", **SOURCED)
+    user = AppUser(email="someone@example.com")
     session.add(user)
     session.flush()
-    session.add(SavedItem(user_id=user.id, item_type="banana", item_id=1, **SOURCED))
+    session.add(SavedItem(user_id=user.id, item_type="banana", item_id=1))
     with pytest.raises(IntegrityError, match="item_type_known"):
         session.flush()
+
+
+def test_polity_wikidata_id_must_be_unique(session):
+    session.add(Polity(name="Roman Republic", wikidata_id="Q17167", **SOURCED))
+    session.flush()
+    session.add(Polity(name="Duplicate", wikidata_id="Q17167", **SOURCED))
+    with pytest.raises(IntegrityError, match="uq_polity_wikidata_id"):
+        session.flush()
+
+
+def test_migration_0002_rolls_back_cleanly_with_data(alembic_config, migrated_engine):
+    """Undo migration 0002 while user rows exist, check 0001's layout is back,
+    then redo it. Rows in the user tables must survive both directions."""
+    with migrated_engine.begin() as conn:
+        user_id = conn.execute(
+            text("INSERT INTO app_user (email) VALUES ('kept@example.com') RETURNING id")
+        ).scalar_one()
+        saved_id = conn.execute(
+            text(
+                "INSERT INTO saved_item (user_id, item_type, item_id) "
+                "VALUES (:u, 'event', 1) RETURNING id"
+            ),
+            {"u": user_id},
+        ).scalar_one()
+        conn.execute(
+            text("INSERT INTO note (saved_item_id, text) VALUES (:s, 'kept note')"),
+            {"s": saved_id},
+        )
+
+    command.downgrade(alembic_config, "0001")
+
+    assert "wikidata_id" not in column_names(migrated_engine, "polity")
+    assert "title" not in column_names(migrated_engine, "rule")
+    with migrated_engine.connect() as conn:
+        for table in USER_TABLES:
+            assert {"source", "licence"} <= column_names(migrated_engine, table)
+            rows = conn.execute(text(f"SELECT source, licence FROM {table}")).all()
+            assert rows == [("user", "user-owned")], table
+
+    command.upgrade(alembic_config, "head")
+
+    assert "wikidata_id" in column_names(migrated_engine, "polity")
+    assert "title" in column_names(migrated_engine, "rule")
+    with migrated_engine.connect() as conn:
+        for table in USER_TABLES:
+            assert not {"source", "licence"} & column_names(migrated_engine, table)
+        assert conn.execute(text("SELECT text FROM note")).scalar_one() == "kept note"
+
+    # Leave the database empty again for any test that runs after this one.
+    command.downgrade(alembic_config, "base")
+    command.upgrade(alembic_config, "head")
 
 
 def test_migrations_can_be_undone_and_redone(alembic_config, migrated_engine):
