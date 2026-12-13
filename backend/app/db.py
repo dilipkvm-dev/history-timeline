@@ -5,8 +5,11 @@ environment variable (see .env.example for the format).
 """
 
 import os
+from collections.abc import Iterator
+from functools import lru_cache
 
 from sqlalchemy import Engine, create_engine
+from sqlalchemy.orm import Session
 
 
 def get_database_url() -> str:
@@ -27,3 +30,18 @@ def get_database_url() -> str:
 def make_engine() -> Engine:
     """Create a SQLAlchemy engine for the configured database."""
     return create_engine(get_database_url())
+
+
+@lru_cache(maxsize=1)
+def get_engine() -> Engine:
+    """The app's shared engine, created the first time it is needed.
+
+    Created lazily, so the app (and its /health check) can start without a database.
+    """
+    return make_engine()
+
+
+def get_session() -> Iterator[Session]:
+    """FastAPI dependency: a database session for one request."""
+    with Session(get_engine()) as session:
+        yield session
