@@ -11,6 +11,27 @@ jobs:
   backend:
     name: Backend tests
     runs-on: ubuntu-latest
+
+    # A real PostgreSQL + PostGIS database for the tests, started fresh for each run.
+    # The password here is a throwaway one for this temporary test database only.
+    services:
+      postgres:
+        image: postgis/postgis:16-3.5
+        env:
+          POSTGRES_USER: history
+          POSTGRES_PASSWORD: ci-test-only
+          POSTGRES_DB: history_test
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U history -d history_test"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+
+    env:
+      DATABASE_URL: postgresql+psycopg://history:ci-test-only@localhost:5432/history_test
+
     defaults:
       run:
         working-directory: backend
@@ -30,8 +51,8 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install -r requirements.txt
 
-      - name: Run backend tests
-        run: python -m pytest -v
+      - name: Run backend tests (including migrations against the database)
+        run: python -m pytest -v -rs
 
   # Frontend job: not added yet. It will be added here once the frontend
   # (frontend/) has real code, package.json and tests to run.
