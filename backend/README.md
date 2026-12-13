@@ -7,11 +7,17 @@ them to the browser (for example, "all events between 500 BCE and 100 CE in Euro
 - **Database:** PostgreSQL with the PostGIS extension for map/location data.
 - **Tests:** pytest. All new backend code needs tests.
 - **Configuration:** settings and secrets come from environment variables, never from code.
-- **Status:** a minimal app with one endpoint, `GET /health`, which returns `{"status": "ok"}`.
+- **Status:** one endpoint, `GET /health`, which returns `{"status": "ok"}`, plus the
+  database tables (see "Database" below).
 
 ## Layout
 
 - `app/main.py`: the FastAPI app and its endpoints.
+- `app/models.py`: the database tables, described in Python (SQLAlchemy models).
+- `app/db.py`: reads the database address from the `DATABASE_URL` environment variable.
+- `alembic.ini`, `migrations/`: Alembic migrations, the step-by-step scripts that create
+  and change the database tables.
+- `.env.example`: a template for your local `.env` file (copy it; never commit `.env`).
 - `tests/`: pytest tests.
 - `requirements.txt`: the packages the backend needs, with exact (pinned) versions.
 
@@ -71,4 +77,34 @@ first, steps 1 and 3), or after stopping the server:
 python -m pytest -v
 ```
 
-You should see `1 passed`.
+Without a database you should see `1 passed` and the database tests listed as skipped.
+With `DATABASE_URL` set (see below) they all run.
+
+## Database
+
+The tables live in PostgreSQL with the PostGIS extension. The app finds the database
+through the `DATABASE_URL` environment variable:
+
+```bash
+cp .env.example .env          # then edit .env with your database's user, password and name
+export DATABASE_URL="postgresql+psycopg://USER:PASSWORD@localhost:5432/DATABASE_NAME"
+```
+
+Create or update the tables by running the migrations (from the backend folder, with the
+virtual environment active):
+
+```bash
+python -m alembic upgrade head      # bring the database up to the latest version
+python -m alembic downgrade -1      # undo the most recent migration
+python -m alembic current           # show which version the database is at
+```
+
+**Warning:** the tests wipe and rebuild the database in `DATABASE_URL`. Point it at a
+separate test database, never one with data you want to keep.
+
+### Rules built into the tables
+
+- Years are signed whole numbers: BCE is negative, and year `0` is refused by the database.
+- Every table has required `source` and `licence` columns.
+- `wikidata_id` must look like `Q123`.
+- If you change `app/models.py`, add a migration too. A test fails if the two disagree.
