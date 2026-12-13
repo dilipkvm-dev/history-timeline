@@ -26,8 +26,9 @@ Standing rules for working on History Timeline. See README.md for what the proje
 
 ## Data
 
-- **Every table stores `source` and `licence` for each record.** Don't import data whose
-  source or licence is unknown.
+- **Every table holding historical content (polities, borders, places, events, people,
+  links, rules) stores `source` and `licence` for each record. User tables (`app_user`,
+  `saved_item`, `note`) do not.** Don't import data whose source or licence is unknown.
 
 ## Testing
 

@@ -105,6 +105,7 @@ separate test database, never one with data you want to keep.
 ### Rules built into the tables
 
 - Years are signed whole numbers: BCE is negative, and year `0` is refused by the database.
-- Every table has required `source` and `licence` columns.
+- Every table holding historical content has required `source` and `licence` columns.
+  User tables (`app_user`, `saved_item`, `note`) don't have them.
 - `wikidata_id` must look like `Q123`.
 - If you change `app/models.py`, add a migration too. A test fails if the two disagree.
